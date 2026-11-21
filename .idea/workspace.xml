@@ -4,11 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5472684e-ca05-4289-9d23-bfd482c66916" name="Changes" comment="2026 Amazon link, updates.">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="5472684e-ca05-4289-9d23-bfd482c66916" name="Changes" comment="visual redesign">
       <change beforePath="$PROJECT_DIR$/assets/css/custom.css" beforeDir="false" afterPath="$PROJECT_DIR$/assets/css/custom.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/config/_default/params.toml" beforeDir="false" afterPath="$PROJECT_DIR$/config/_default/params.toml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/static/main.js" beforeDir="false" afterPath="$PROJECT_DIR$/static/main.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -92,61 +89,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.051960772834136" />
-      <entry key="MS500" value="1.9308592470965755" />
-      <entry key="S2" value="3.5728009324673606" />
-      <entry key="S5" value="6.798272509145816" />
-      <entry key="S10" value="12.475892930557386" />
-      <entry key="S30" value="30.891367281836096" />
-      <entry key="S60" value="49.842039652737206" />
-      <entry key="M2" value="74.19085631912587" />
-      <entry key="M5" value="134.4161885371246" />
-      <entry key="M10" value="243.13588146462587" />
-      <entry key="M15" value="350.0442068680813" />
-      <entry key="M30" value="611.4493709374397" />
-      <entry key="H1" value="1030.290626646627" />
-      <entry key="H2" value="1764.6597147773903" />
-      <entry key="H4" value="2709.340179460419" />
-      <entry key="D1" value="4576.809572387079" />
-      <entry key="W1" value="5156.802326514943" />
+      <entry key="MS100" value="1.0020194394507613" />
+      <entry key="MS500" value="1.4765021095726703" />
+      <entry key="S2" value="4.0077830550892735" />
+      <entry key="S5" value="7.587923472695074" />
+      <entry key="S10" value="12.856636320411143" />
+      <entry key="S30" value="30.321183162498688" />
+      <entry key="S60" value="43.89607442867678" />
+      <entry key="M2" value="59.645621029446886" />
+      <entry key="M5" value="110.48751309610695" />
+      <entry key="M10" value="211.29071148997863" />
+      <entry key="M15" value="315.64274223896285" />
+      <entry key="M30" value="583.9223428276239" />
+      <entry key="H1" value="1015.5435445558203" />
+      <entry key="H2" value="1761.203355837273" />
+      <entry key="H4" value="2723.129238554406" />
+      <entry key="D1" value="4633.013192298186" />
+      <entry key="W1" value="5227.095236309952" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
-      <entry key="S10" value="4.713638289654678E-303" />
-      <entry key="S30" value="3.461353547287872E-101" />
-      <entry key="S60" value="1.2038166832615478E-50" />
-      <entry key="M2" value="2.3898322008767686E-25" />
-      <entry key="M5" value="3.696866782640618E-10" />
-      <entry key="M10" value="4.2944803410826976E-5" />
-      <entry key="M15" value="0.0020964641761875443" />
-      <entry key="M30" value="0.10237027327174447" />
-      <entry key="H1" value="0.715636389931096" />
-      <entry key="H2" value="1.9345410882142018" />
-      <entry key="H4" value="3.7880964985168277" />
-      <entry key="D1" value="14.201026333412338" />
-      <entry key="W1" value="20.587100542082823" />
+      <entry key="S10" value="8.124811E-317" />
+      <entry key="S30" value="8.941251523727118E-106" />
+      <entry key="S60" value="6.118381221144789E-53" />
+      <entry key="M2" value="1.703748538651606E-26" />
+      <entry key="M5" value="1.2854317895040567E-10" />
+      <entry key="M10" value="2.5323179681893318E-5" />
+      <entry key="M15" value="0.0014742094497920434" />
+      <entry key="M30" value="0.08584395834262923" />
+      <entry key="H1" value="0.6553304568152514" />
+      <entry key="H2" value="1.8512365933299981" />
+      <entry key="H4" value="3.7056382265183925" />
+      <entry key="D1" value="14.149032042058305" />
+      <entry key="W1" value="20.576315656224352" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9738366075186701" />
-      <entry key="MS500" value="1.8837652363608786" />
-      <entry key="S2" value="3.5518022518673558" />
-      <entry key="S5" value="6.78432344669152" />
-      <entry key="S10" value="12.463850756170675" />
-      <entry key="S30" value="30.880310495064407" />
-      <entry key="S60" value="49.83179149008946" />
-      <entry key="M2" value="74.18237393677347" />
-      <entry key="M5" value="134.4090617694744" />
-      <entry key="M10" value="243.12889631405557" />
-      <entry key="M15" value="350.039271720982" />
-      <entry key="M30" value="611.5449690450894" />
-      <entry key="H1" value="1031.0002116839764" />
-      <entry key="H2" value="1766.5891935328355" />
-      <entry key="H4" value="2713.124143023282" />
-      <entry key="D1" value="4591.008915411194" />
-      <entry key="W1" value="5177.389122646239" />
+      <entry key="MS100" value="0.9279238890390669" />
+      <entry key="MS500" value="1.4363290907548365" />
+      <entry key="S2" value="3.977395569547077" />
+      <entry key="S5" value="7.564654500408708" />
+      <entry key="S10" value="12.83600362443966" />
+      <entry key="S30" value="30.303049684400783" />
+      <entry key="S60" value="43.882379776135444" />
+      <entry key="M2" value="59.63630705508019" />
+      <entry key="M5" value="110.4808827783407" />
+      <entry key="M10" value="211.28436790008172" />
+      <entry key="M15" value="315.6377514455468" />
+      <entry key="M30" value="584.0017276687249" />
+      <entry key="H1" value="1016.192938210176" />
+      <entry key="H2" value="1763.0495490378726" />
+      <entry key="H4" value="2726.830733939735" />
+      <entry key="D1" value="4647.160530500815" />
+      <entry key="W1" value="5247.671245328923" />
     </decayedShown>
   </component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/usr/bin/php" />
@@ -364,15 +361,7 @@
       <workItem from="1794709559827" duration="712000" />
       <workItem from="1794796275096" duration="2240000" />
       <workItem from="1794855651787" duration="1804000" />
-      <workItem from="1795294108329" duration="5190000" />
-    </task>
-    <task id="LOCAL-00090" summary="Buch der Tatsachen für Erwachsene">
-      <option name="closed" value="true" />
-      <created>1780013038210</created>
-      <option name="number" value="00090" />
-      <option name="presentableId" value="LOCAL-00090" />
-      <option name="project" value="LOCAL" />
-      <updated>1780013038210</updated>
+      <workItem from="1795294108329" duration="5644000" />
     </task>
     <task id="LOCAL-00091" summary="tpsf-24; tpsf essentials">
       <option name="closed" value="true" />
@@ -758,7 +747,15 @@
       <option name="project" value="LOCAL" />
       <updated>1794796443334</updated>
     </task>
-    <option name="localTasksCounter" value="139" />
+    <task id="LOCAL-00139" summary="visual redesign">
+      <option name="closed" value="true" />
+      <created>1795299343397</created>
+      <option name="number" value="00139" />
+      <option name="presentableId" value="LOCAL-00139" />
+      <option name="project" value="LOCAL" />
+      <updated>1795299343398</updated>
+    </task>
+    <option name="localTasksCounter" value="140" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -796,7 +793,6 @@
     <ignored-roots>
       <path value="$PROJECT_DIR$/.." />
     </ignored-roots>
-    <MESSAGE value="Kurd Laßwitz biography" />
     <MESSAGE value="Carmilla and author bio" />
     <MESSAGE value="Idoru Toei Link Fungus" />
     <MESSAGE value="Idoru Toei Link Fungus update" />
@@ -821,6 +817,7 @@
     <MESSAGE value="tpsf-27: terms of surrender" />
     <MESSAGE value="2026 cover refresh" />
     <MESSAGE value="2026 Amazon link, updates." />
-    <option name="LAST_COMMIT_MESSAGE" value="2026 Amazon link, updates." />
+    <MESSAGE value="visual redesign" />
+    <option name="LAST_COMMIT_MESSAGE" value="visual redesign" />
   </component>
 </project>

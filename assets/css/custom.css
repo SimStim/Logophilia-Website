@@ -328,7 +328,7 @@ html.dark button[type="submit"]:hover:not(:disabled) {
 }
 
 html:not(.dark) .logophilia-progress .progress-bar {
-    background-color: #36482e;
+    background-color: #a69054;
 }
 
 html:not(.dark) .logophilia-progress .progress-text {
