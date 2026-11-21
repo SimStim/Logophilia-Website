@@ -76,3 +76,269 @@ h6 {
     float: left;
     margin: 0.25em 0.75em 0 0;
 }
+
+/* One link treatment across the whole site: no underline at rest, underline
+ * on hover only. Covers menus, the site title, body links, icons and footer
+ * links alike in both appearances; each link's own color drives the line. */
+html:not(.dark) a {
+    color: #4a4f43;
+    text-decoration-line: none;
+}
+
+html:not(.dark) a:hover {
+    color: #cc0000;
+    text-decoration-line: underline;
+    text-decoration-color: currentColor;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+}
+
+html.dark a {
+    text-decoration-line: none;
+}
+
+html.dark a:hover {
+    text-decoration-line: underline;
+    text-decoration-color: currentColor;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+}
+
+/* Dark appearance — every link shares one ivory palette: menus, site title,
+ * body links, icons and footer links, with white on hover. */
+html.dark a[href],
+html.dark a:not([href]) {
+    color: #f0e4d2;
+}
+
+html.dark a[href]:hover,
+html.dark a:not([href]):hover {
+    color: #ffffff;
+}
+
+/* Dark appearance — recessed cobalt form fields instead of bright defaults.
+ * Search input is excluded because the search modal styles it itself. */
+html.dark input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]):not([type="submit"]):not([type="button"]):not([type="search"]),
+html.dark textarea {
+    background-color: #2e4a70;
+    color: #f0e4d2;
+    border: 1px solid #5b7ba8;
+    border-radius: 0.375rem;
+    padding: 0.5rem 0.75rem;
+    color-scheme: dark;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+    color: #9fb3cf;
+    opacity: 1;
+}
+
+html.dark input[type="file"]::file-selector-button {
+    background-color: #223454;
+    color: #f0e4d2;
+    border: 1px solid #5b7ba8;
+    border-radius: 0.25rem;
+    padding: 0.25rem 0.5rem;
+    margin-inline-end: 0.75rem;
+    cursor: pointer;
+}
+
+/* Checkboxes/radios are custom-drawn by the theme (appearance: none), so
+ * accent-color has no effect — override the color it uses for the tick fill. */
+html.dark input[type="checkbox"],
+html.dark input[type="radio"] {
+    color: #5b7ba8;
+    background-color: #2e4a70;
+    border-color: #5b7ba8;
+}
+
+html.dark input[type="checkbox"] {
+    border-radius: 0.25rem;
+}
+
+html.dark input[type="checkbox"]:checked,
+html.dark input[type="radio"]:checked,
+html.dark input[type="checkbox"]:indeterminate {
+    background-color: #5b7ba8;
+    border-color: #5b7ba8;
+}
+
+/* Cobalt focus cue for these controls, matching their checked state. */
+html.dark input[type="checkbox"]:focus,
+html.dark input[type="radio"]:focus {
+    border-color: #8fb0d8;
+    outline: none;
+    box-shadow: none;
+}
+
+/* Same single-border focus behaviour as light mode: only the border changes. */
+html.dark input:focus,
+html.dark textarea:focus {
+    border-color: #c8b273;
+    outline: none;
+    box-shadow: none;
+}
+
+/* Keep the recessed cobalt background when the browser autofills a field. */
+html.dark input:-webkit-autofill,
+html.dark input:-webkit-autofill:hover,
+html.dark input:-webkit-autofill:focus {
+    -webkit-box-shadow: 0 0 0 1000px #2e4a70 inset;
+    box-shadow: 0 0 0 1000px #2e4a70 inset;
+    -webkit-text-fill-color: #f0e4d2;
+    caret-color: #f0e4d2;
+}
+
+/* Light appearance — replace the theme's white / blue-gray / blue-focus
+ * form controls with warm gold fields and Douglas Fir outlines. */
+html:not(.dark) input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]):not([type="submit"]):not([type="button"]):not([type="search"]):not([type="file"]),
+html:not(.dark) textarea {
+    background-color: #e8d5ae;
+    color: #202a1e;
+    border: 1px solid #5b6b4d;
+    border-radius: 0.375rem;
+    padding: 0.5rem 0.75rem;
+}
+
+html:not(.dark) input::placeholder,
+html:not(.dark) textarea::placeholder {
+    color: #8a8f7d;
+    opacity: 1;
+}
+
+html:not(.dark) input:focus,
+html:not(.dark) textarea:focus {
+    border-color: #36482e;
+    outline: none;
+    box-shadow: none;
+}
+
+/* Autofill paints its own background in WebKit/Blink; override it too. */
+html:not(.dark) input:-webkit-autofill,
+html:not(.dark) input:-webkit-autofill:hover,
+html:not(.dark) input:-webkit-autofill:focus {
+    -webkit-box-shadow: 0 0 0 1000px #e8d5ae inset;
+    box-shadow: 0 0 0 1000px #e8d5ae inset;
+    -webkit-text-fill-color: #202a1e;
+    caret-color: #202a1e;
+}
+
+/* Light counterpart of the dark file-picker button, in light-mode colors. */
+html:not(.dark) input[type="file"]::file-selector-button {
+    background-color: #e8d5ae;
+    color: #202a1e;
+    border: 1px solid #5b6b4d;
+    border-radius: 0.25rem;
+    padding: 0.25rem 0.5rem;
+    margin-inline-end: 0.75rem;
+    cursor: pointer;
+}
+
+/* The search modal supplies its own transparent background; align only its
+ * border with the other dark-mode fields (blue-gray, not gold). */
+html.dark input[type="search"] {
+    border-color: #5b7ba8;
+}
+
+html.dark input[type="search"]:focus {
+    border-color: #8fb0d8;
+}
+
+/* Checkboxes/radios: fir tick fill, warm gold resting field. */
+html:not(.dark) input[type="checkbox"],
+html:not(.dark) input[type="radio"] {
+    color: #36482e;
+    background-color: #e8d5ae;
+    border-color: #5b6b4d;
+}
+
+html:not(.dark) input[type="checkbox"] {
+    border-radius: 0.25rem;
+}
+
+html:not(.dark) input[type="checkbox"]:checked,
+html:not(.dark) input[type="radio"]:checked,
+html:not(.dark) input[type="checkbox"]:indeterminate {
+    background-color: #36482e;
+    border-color: #36482e;
+}
+
+/* Form submit buttons (submissions, contact, newsletter): one shape, with
+ * palette-matched fills in each appearance. Inline width styles are kept. */
+button[type="submit"] {
+    border: 1px solid transparent;
+    border-radius: 0.375rem;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+    line-height: 1.5;
+    cursor: pointer;
+    transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+button[type="submit"]:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+button[type="submit"]:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+html:not(.dark) button[type="submit"] {
+    background-color: #36482e;
+    border-color: #36482e;
+    color: #f0e4d2;
+}
+
+html:not(.dark) button[type="submit"]:hover:not(:disabled) {
+    background-color: #4f5b46;
+    border-color: #4f5b46;
+}
+
+html.dark button[type="submit"] {
+    background-color: #3a577f;
+    border-color: #8fb0d8;
+    color: #f0e4d2;
+}
+
+html.dark button[type="submit"]:hover:not(:disabled) {
+    background-color: #456895;
+    border-color: #8fb0d8;
+}
+
+/* Upload progress UI (markup and classes injected by static/main.js).
+ * JS only drives the inline width; all appearance lives here. */
+.logophilia-progress {
+    margin-top: 0.75rem;
+}
+
+.logophilia-progress .progress-bar {
+    width: 0;
+    height: 1.25rem;
+    border-radius: 0.25rem;
+    transition: width 300ms ease;
+}
+
+.logophilia-progress .progress-text {
+    margin-top: 0.375rem;
+    font-size: 0.875rem;
+    font-variant-numeric: tabular-nums;
+}
+
+html:not(.dark) .logophilia-progress .progress-bar {
+    background-color: #36482e;
+}
+
+html:not(.dark) .logophilia-progress .progress-text {
+    color: #4a4f43;
+}
+
+html.dark .logophilia-progress .progress-bar {
+    background-color: #a8c6e8;
+}
+
+html.dark .logophilia-progress .progress-text {
+    color: #f0e4d2;
+}

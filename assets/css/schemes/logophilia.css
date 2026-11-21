@@ -1,0 +1,76 @@
+/* Logophilia house palette — custom Blowfish colour scheme.
+ *
+ * Selected with colorScheme = "logophilia" in config/_default/params.toml.
+ * This file lives in the project's assets (not in the theme submodule), so
+ * Blowfish upgrades overwrite neither this scheme nor the design it defines.
+ *
+ * Contract with Blowfish: RGB triplets (r, g, b) for neutral / primary /
+ * secondary shades 50..900, plus a neutral default. Tailwind consumes these
+ * variables for both light and dark utilities, including prose inversion.
+ *
+ * Palette: Pearled Ivory (ground), Bright Cobalt (structure/links/dark
+ * background), Rich Gold (accents), Ultimate Gray (muted detail).
+ * Navigation menus are accented separately in assets/css/custom.css.
+ * No gradients.
+ */
+
+:root {
+  /* Warm ivory neutrals */
+  --color-neutral: 250, 246, 238;
+  --color-neutral-50: 253, 251, 246;
+  --color-neutral-100: 247, 242, 233;
+  --color-neutral-200: 240, 228, 210;
+  --color-neutral-300: 216, 205, 189;
+  --color-neutral-400: 147, 149, 151;
+  --color-neutral-500: 108, 111, 105;
+  --color-neutral-600: 84, 90, 80;
+  --color-neutral-700: 62, 72, 55;
+  --color-neutral-800: 48, 58, 42;
+  --color-neutral-900: 32, 42, 28;
+
+  /* Bright Cobalt — headings, links, interactive accents */
+  --color-primary-50: 240, 246, 252;
+  --color-primary-100: 220, 231, 244;
+  --color-primary-200: 188, 206, 228;
+  --color-primary-300: 145, 173, 210;
+  --color-primary-400: 110, 145, 192;
+  --color-primary-500: 76, 110, 158;
+  --color-primary-600: 65, 99, 146;
+  --color-primary-700: 53, 81, 121;
+  --color-primary-800: 42, 64, 97;
+  --color-primary-900: 30, 46, 70;
+
+  /* Rich Gold — restrained secondary accents */
+  --color-secondary-50: 251, 248, 238;
+  --color-secondary-100: 244, 236, 216;
+  --color-secondary-200: 234, 219, 184;
+  --color-secondary-300: 219, 198, 146;
+  --color-secondary-400: 205, 184, 125;
+  --color-secondary-500: 200, 178, 115;
+  --color-secondary-600: 166, 144, 84;
+  --color-secondary-700: 128, 110, 62;
+  --color-secondary-800: 96, 82, 46;
+  --color-secondary-900: 64, 55, 31;
+}
+
+/* Dark appearance: Bright Cobalt surfaces with light, legible foregrounds. */
+html.dark {
+  --color-neutral: 250, 246, 238;
+  --color-neutral-50: 250, 252, 255;
+  --color-neutral-100: 240, 247, 255;
+  --color-neutral-200: 230, 240, 252;
+  --color-neutral-300: 215, 230, 248;
+  --color-neutral-400: 190, 208, 232;
+  --color-neutral-500: 165, 186, 216;
+  --color-neutral-600: 120, 145, 180;
+  --color-neutral-700: 32, 50, 78;
+  --color-neutral-800: 65, 99, 146;
+  --color-neutral-900: 48, 74, 112;
+
+  /* Lift the shades used for dark-mode links, borders and focus rings. */
+  --color-primary-400: 200, 222, 248;
+  --color-primary-600: 190, 218, 248;
+
+  /* Keep secondary-500 usable for white-text controls; lighten code text. */
+  --color-secondary-400: 232, 214, 166;
+}

@@ -690,11 +690,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function createProgressBar() {
         const container = document.createElement('div');
-        container.className = 'progress-container';
+        container.className = 'progress-container logophilia-progress';
         container.style.display = 'none';
         container.innerHTML = `
-      <div class="progress-bar" style="width:0;background:#36482e;height:20px;border-radius:4px;transition:width 0.3s"></div>
-      <div class="progress-text" style="margin-top:5px;font-size:14px">0%</div>
+      <div class="progress-bar progress-fill"></div>
+      <div class="progress-text">0%</div>
     `;
         return container;
     }
