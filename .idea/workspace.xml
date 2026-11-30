@@ -4,9 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5472684e-ca05-4289-9d23-bfd482c66916" name="Changes" comment="new Hermes APK">
+    <list default="true" id="5472684e-ca05-4289-9d23-bfd482c66916" name="Changes" comment="rain">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/idoru.toei/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/content/idoru.toei/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/idoru.toei/rain.js" beforeDir="false" afterPath="$PROJECT_DIR$/content/idoru.toei/rain.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -100,23 +100,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.1033468950183816" />
-      <entry key="MS500" value="2.0630870458079418" />
-      <entry key="S2" value="4.226690331391687" />
-      <entry key="S5" value="8.714207951899585" />
-      <entry key="S10" value="15.519354599528759" />
-      <entry key="S30" value="32.31788786699769" />
-      <entry key="S60" value="43.19382079563728" />
-      <entry key="M2" value="57.79741603749857" />
-      <entry key="M5" value="101.81073914343378" />
-      <entry key="M10" value="190.2223629678926" />
-      <entry key="M15" value="288.1681457013868" />
-      <entry key="M30" value="587.9018974086857" />
-      <entry key="H1" value="1134.2931455819214" />
-      <entry key="H2" value="2040.7273937930916" />
-      <entry key="H4" value="3265.0739340153536" />
-      <entry key="D1" value="5867.13577916728" />
-      <entry key="W1" value="6700.711825656221" />
+      <entry key="MS100" value="1.2043408418738892" />
+      <entry key="MS500" value="2.3370226481865064" />
+      <entry key="S2" value="4.154942621433946" />
+      <entry key="S5" value="7.517146818027898" />
+      <entry key="S10" value="12.530855572958597" />
+      <entry key="S30" value="26.877852138454436" />
+      <entry key="S60" value="36.738640616667894" />
+      <entry key="M2" value="46.464185322413954" />
+      <entry key="M5" value="78.56090818926366" />
+      <entry key="M10" value="153.21854598645166" />
+      <entry key="M15" value="242.04578657176322" />
+      <entry key="M30" value="530.0823776787236" />
+      <entry key="H1" value="1075.1837072250923" />
+      <entry key="H2" value="1990.4837328039675" />
+      <entry key="H4" value="3234.651770607229" />
+      <entry key="D1" value="5895.5892602601525" />
+      <entry key="W1" value="6750.536365237942" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -124,37 +124,37 @@
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
       <entry key="S10" value="0.0" />
-      <entry key="S30" value="2.8363860410693E-174" />
-      <entry key="S60" value="3.446037879309008E-87" />
-      <entry key="M2" value="1.2786369578397355E-43" />
-      <entry key="M5" value="1.8162922874844105E-17" />
-      <entry key="M10" value="9.518896131995034E-9" />
-      <entry key="M15" value="7.678412241548293E-6" />
-      <entry key="M30" value="0.006195350083065118" />
-      <entry key="H1" value="0.176050965446765" />
-      <entry key="H2" value="0.9595132043430625" />
-      <entry key="H4" value="2.667826194666788" />
-      <entry key="D1" value="13.394992739262173" />
-      <entry key="W1" value="20.41596272182218" />
+      <entry key="S30" value="9.962370993822873E-180" />
+      <entry key="S60" value="6.4583076977779145E-90" />
+      <entry key="M2" value="5.535369239102064E-45" />
+      <entry key="M5" value="5.173035704373382E-18" />
+      <entry key="M10" value="5.0800320993963965E-9" />
+      <entry key="M15" value="5.051937906804037E-6" />
+      <entry key="M30" value="0.0050252670040348705" />
+      <entry key="H1" value="0.15855686700234048" />
+      <entry key="H2" value="0.9105929383636845" />
+      <entry key="H4" value="2.59892767419921" />
+      <entry key="D1" value="13.33670646763329" />
+      <entry key="W1" value="20.403247997528947" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9939435432597473" />
-      <entry key="MS500" value="1.9939381672654715" />
-      <entry key="S2" value="4.194234682598901" />
-      <entry key="S5" value="8.690257599795316" />
-      <entry key="S10" value="15.498444200456545" />
-      <entry key="S30" value="32.303529387635926" />
-      <entry key="S60" value="43.184137833450045" />
-      <entry key="M2" value="57.790928050629226" />
-      <entry key="M5" value="101.80611366259704" />
-      <entry key="M10" value="190.21763554646165" />
-      <entry key="M15" value="288.16265755229995" />
-      <entry key="M30" value="587.9008033694633" />
-      <entry key="H1" value="1134.4612141567382" />
-      <entry key="H2" value="2041.6797392095245" />
-      <entry key="H4" value="3267.736032834733" />
-      <entry key="D1" value="5880.528631320289" />
-      <entry key="W1" value="6721.1274052442295" />
+      <entry key="MS100" value="1.0741122745439795" />
+      <entry key="MS500" value="2.2561639670259503" />
+      <entry key="S2" value="4.117206736350079" />
+      <entry key="S5" value="7.490550186560974" />
+      <entry key="S10" value="12.507527867179634" />
+      <entry key="S30" value="26.860853778272215" />
+      <entry key="S60" value="36.72720523552406" />
+      <entry key="M2" value="46.457150733449666" />
+      <entry key="M5" value="78.55657977518827" />
+      <entry key="M10" value="153.21445990201025" />
+      <entry key="M15" value="242.04112027492235" />
+      <entry key="M30" value="530.0809557648837" />
+      <entry key="H1" value="1075.334805935081" />
+      <entry key="H2" value="1991.3873884800462" />
+      <entry key="H4" value="3237.245051250732" />
+      <entry key="D1" value="5908.923824179321" />
+      <entry key="W1" value="6770.939228728948" />
     </decayedShown>
   </component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/usr/bin/php" />
@@ -378,15 +378,7 @@
       <workItem from="1795838186697" duration="4075000" />
       <workItem from="1795933409337" duration="150000" />
       <workItem from="1795980980916" duration="41000" />
-      <workItem from="1796010876544" duration="3726000" />
-    </task>
-    <task id="LOCAL-00095" summary="target fix">
-      <option name="closed" value="true" />
-      <created>1780302595745</created>
-      <option name="number" value="00095" />
-      <option name="presentableId" value="LOCAL-00095" />
-      <option name="project" value="LOCAL" />
-      <updated>1780302595746</updated>
+      <workItem from="1796010876544" duration="4486000" />
     </task>
     <task id="LOCAL-00096" summary="free loot page points to mnemonics signup (phplist) now.">
       <option name="closed" value="true" />
@@ -772,7 +764,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795933525729</updated>
     </task>
-    <option name="localTasksCounter" value="144" />
+    <task id="LOCAL-00144" summary="rain">
+      <option name="closed" value="true" />
+      <created>1796014718253</created>
+      <option name="number" value="00144" />
+      <option name="presentableId" value="LOCAL-00144" />
+      <option name="project" value="LOCAL" />
+      <updated>1796014718254</updated>
+    </task>
+    <option name="localTasksCounter" value="145" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -810,7 +810,6 @@
     <ignored-roots>
       <path value="$PROJECT_DIR$/.." />
     </ignored-roots>
-    <MESSAGE value="Blurbs" />
     <MESSAGE value="Idoru Toei page update (promotion)" />
     <MESSAGE value="updates" />
     <MESSAGE value="fix typography" />
@@ -835,6 +834,7 @@
     <MESSAGE value="Hermes landing page" />
     <MESSAGE value="Hermes landing page rewrite" />
     <MESSAGE value="new Hermes APK" />
-    <option name="LAST_COMMIT_MESSAGE" value="new Hermes APK" />
+    <MESSAGE value="rain" />
+    <option name="LAST_COMMIT_MESSAGE" value="rain" />
   </component>
 </project>

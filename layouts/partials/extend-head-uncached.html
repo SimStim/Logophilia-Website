@@ -1,0 +1,23 @@
+{{- /* Paint the rain intro's black screen before the body is parsed, so slow
+       responses cannot flash the heading and first paragraph first. */ -}}
+{{- with .File -}}
+  {{- if eq .Path "idoru.toei/index.html" -}}
+    <style>
+      .rain-pending { background: #000 !important; }
+      .rain-pending body { visibility: hidden !important; }
+    </style>
+    <script>
+      (function () {
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          return;
+        }
+        var root = document.documentElement;
+        root.classList.add('rain-pending');
+        // Failsafe: never leave the page hidden if rain.js fails to load.
+        window.__rainPendingTimer = window.setTimeout(function () {
+          root.classList.remove('rain-pending');
+        }, 4000);
+      })();
+    </script>
+  {{- end -}}
+{{- end -}}

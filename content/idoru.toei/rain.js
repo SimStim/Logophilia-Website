@@ -33,6 +33,7 @@
     return;
   }
 
+  const pageRoot = document.documentElement;
   const script = document.currentScript;
   const attr = (key, fallback) =>
     script && script.dataset[key] !== undefined ? script.dataset[key] : fallback;
@@ -90,12 +91,15 @@
   canvas.id = 'rain-canvas';
   root.appendChild(canvas);
 
-  // Inject synchronously while the page is still parsing: no black-screen flash.
+  // Inject synchronously while the page is still parsing. The head hook has
+  // already hidden the body; the failsafe is no longer needed from here on.
   document.head.appendChild(style);
   (document.body || document.documentElement).appendChild(root);
+  clearTimeout(window.__rainPendingTimer);
 
   const ctx = canvas.getContext('2d');
   if (!ctx) {
+    pageRoot.classList.remove('rain-pending');
     root.remove();
     style.remove();
     return;
@@ -186,6 +190,7 @@
   let revealDuration = 0;
   let raf = 0;
   let safetyTimer = 0;
+  let released = false;
 
   function cleanup() {
     cancelAnimationFrame(raf);
@@ -291,6 +296,12 @@
         ctx.fillRect(right - seamWidth, 0, seamWidth, boundary);
         ctx.globalAlpha = 1;
       }
+    }
+
+    // The black canvas is painted now — safe to reveal the page behind it.
+    if (!released) {
+      pageRoot.classList.remove('rain-pending');
+      released = true;
     }
 
     if (!revealing) {
