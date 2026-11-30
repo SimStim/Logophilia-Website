@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5472684e-ca05-4289-9d23-bfd482c66916" name="Changes" comment="Hermes landing page rewrite" />
+    <list default="true" id="5472684e-ca05-4289-9d23-bfd482c66916" name="Changes" comment="new Hermes APK">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/idoru.toei/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/content/idoru.toei/index.html" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -30,7 +33,13 @@
                                     <execution>
                                       <execution>
                                         <execution>
-                                          <execution />
+                                          <execution>
+                                            <execution>
+                                              <execution>
+                                                <execution />
+                                              </execution>
+                                            </execution>
+                                          </execution>
                                         </execution>
                                       </execution>
                                     </execution>
@@ -91,23 +100,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000478232567181" />
-      <entry key="MS500" value="1.2167343908786716" />
-      <entry key="S2" value="1.682310347213872" />
-      <entry key="S5" value="1.858208443350569" />
-      <entry key="S10" value="1.9263954033513815" />
-      <entry key="S30" value="1.974837333180218" />
-      <entry key="S60" value="1.9896459720478676" />
-      <entry key="M2" value="2.6560299814048065" />
-      <entry key="M5" value="28.762226243981697" />
-      <entry key="M10" value="117.86270021905247" />
-      <entry key="M15" value="214.90300438506375" />
-      <entry key="M30" value="494.85566629750855" />
-      <entry key="H1" value="981.849740021823" />
-      <entry key="H2" value="1798.4512886890882" />
-      <entry key="H4" value="2882.188053489461" />
-      <entry key="D1" value="5112.35189928313" />
-      <entry key="W1" value="5815.944864048641" />
+      <entry key="MS100" value="1.1033468950183816" />
+      <entry key="MS500" value="2.0630870458079418" />
+      <entry key="S2" value="4.226690331391687" />
+      <entry key="S5" value="8.714207951899585" />
+      <entry key="S10" value="15.519354599528759" />
+      <entry key="S30" value="32.31788786699769" />
+      <entry key="S60" value="43.19382079563728" />
+      <entry key="M2" value="57.79741603749857" />
+      <entry key="M5" value="101.81073914343378" />
+      <entry key="M10" value="190.2223629678926" />
+      <entry key="M15" value="288.1681457013868" />
+      <entry key="M30" value="587.9018974086857" />
+      <entry key="H1" value="1134.2931455819214" />
+      <entry key="H2" value="2040.7273937930916" />
+      <entry key="H4" value="3265.0739340153536" />
+      <entry key="D1" value="5867.13577916728" />
+      <entry key="W1" value="6700.711825656221" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -115,37 +124,37 @@
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
       <entry key="S10" value="0.0" />
-      <entry key="S30" value="2.2933193172104247E-139" />
-      <entry key="S60" value="9.798726635144946E-70" />
-      <entry key="M2" value="6.818236333114113E-35" />
-      <entry key="M5" value="5.622839121087225E-14" />
-      <entry key="M10" value="5.296287443965178E-7" />
-      <entry key="M15" value="1.1190806797453164E-4" />
-      <entry key="M30" value="0.02365161705824034" />
-      <entry key="H1" value="0.34398214813318734" />
-      <entry key="H2" value="1.3412190159696344" />
-      <entry key="H4" value="3.1541468247945734" />
-      <entry key="D1" value="13.77409935873858" />
-      <entry key="W1" value="20.497523677110067" />
+      <entry key="S30" value="2.8363860410693E-174" />
+      <entry key="S60" value="3.446037879309008E-87" />
+      <entry key="M2" value="1.2786369578397355E-43" />
+      <entry key="M5" value="1.8162922874844105E-17" />
+      <entry key="M10" value="9.518896131995034E-9" />
+      <entry key="M15" value="7.678412241548293E-6" />
+      <entry key="M30" value="0.006195350083065118" />
+      <entry key="H1" value="0.176050965446765" />
+      <entry key="H2" value="0.9595132043430625" />
+      <entry key="H4" value="2.667826194666788" />
+      <entry key="D1" value="13.394992739262173" />
+      <entry key="W1" value="20.41596272182218" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0414754016805234" />
-      <entry key="MS500" value="0.7174490113202183" />
-      <entry key="S2" value="1.5119316990141398" />
-      <entry key="S5" value="1.7847317737555313" />
-      <entry key="S10" value="1.8886782835981095" />
-      <entry key="S30" value="1.9620380761738814" />
-      <entry key="S60" value="1.9832162050087274" />
-      <entry key="M2" value="2.6525805032131906" />
-      <entry key="M5" value="28.756837663533474" />
-      <entry key="M10" value="117.85335089737092" />
-      <entry key="M15" value="214.89247986843102" />
-      <entry key="M30" value="494.86872288415145" />
-      <entry key="H1" value="982.1846736804425" />
-      <entry key="H2" value="1799.7853939085078" />
-      <entry key="H4" value="2885.3368030662205" />
-      <entry key="D1" value="5126.124016577021" />
-      <entry key="W1" value="5836.442034130715" />
+      <entry key="MS100" value="0.9939435432597473" />
+      <entry key="MS500" value="1.9939381672654715" />
+      <entry key="S2" value="4.194234682598901" />
+      <entry key="S5" value="8.690257599795316" />
+      <entry key="S10" value="15.498444200456545" />
+      <entry key="S30" value="32.303529387635926" />
+      <entry key="S60" value="43.184137833450045" />
+      <entry key="M2" value="57.790928050629226" />
+      <entry key="M5" value="101.80611366259704" />
+      <entry key="M10" value="190.21763554646165" />
+      <entry key="M15" value="288.16265755229995" />
+      <entry key="M30" value="587.9008033694633" />
+      <entry key="H1" value="1134.4612141567382" />
+      <entry key="H2" value="2041.6797392095245" />
+      <entry key="H4" value="3267.736032834733" />
+      <entry key="D1" value="5880.528631320289" />
+      <entry key="W1" value="6721.1274052442295" />
     </decayedShown>
   </component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/usr/bin/php" />
@@ -161,42 +170,42 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;git.auto.fetch.suggestion.counter&quot;: &quot;3&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;kronk.content.tree.expanded.paths&quot;: &quot;&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/Ed/Nextcloud-Logophilia/Logophilia.eu/website/assets/files&quot;,
-    &quot;multi.workspaceId&quot;: &quot;5abf89174a1ad575&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;File.Encoding&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
-    &quot;two.files.diff.last.used.file&quot;: &quot;/home/Ed/Nextcloud-Logophilia/Logophilia.eu/website/themes/blowfish/layouts/partials/head.html&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "git.auto.fetch.suggestion.counter": "3",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kronk.content.tree.expanded.paths": "",
+    "last_opened_file_path": "/home/Ed/Downloads/Screenshot_20261129_234329.png",
+    "multi.workspaceId": "5abf89174a1ad575",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "File.Encoding",
+    "to.speed.mode.migration.done": "true",
+    "two.files.diff.last.used.file": "/home/Ed/Nextcloud-Logophilia/Logophilia.eu/website/themes/blowfish/layouts/partials/head.html",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/static/files" />
       <recent name="$PROJECT_DIR$/assets/files" />
       <recent name="$PROJECT_DIR$/content" />
       <recent name="$PROJECT_DIR$/assets" />
       <recent name="$PROJECT_DIR$/content/lea/2026/xhtml" />
-      <recent name="$PROJECT_DIR$/content/idoru.toei" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/assets/files" />
@@ -367,14 +376,9 @@
       <workItem from="1795294108329" duration="6080000" />
       <workItem from="1795754337371" duration="1268000" />
       <workItem from="1795838186697" duration="4075000" />
-    </task>
-    <task id="LOCAL-00094" summary="phpList link on newsletter page">
-      <option name="closed" value="true" />
-      <created>1780301464275</created>
-      <option name="number" value="00094" />
-      <option name="presentableId" value="LOCAL-00094" />
-      <option name="project" value="LOCAL" />
-      <updated>1780301464276</updated>
+      <workItem from="1795933409337" duration="150000" />
+      <workItem from="1795980980916" duration="41000" />
+      <workItem from="1796010876544" duration="3726000" />
     </task>
     <task id="LOCAL-00095" summary="target fix">
       <option name="closed" value="true" />
@@ -760,7 +764,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795844006278</updated>
     </task>
-    <option name="localTasksCounter" value="143" />
+    <task id="LOCAL-00143" summary="new Hermes APK">
+      <option name="closed" value="true" />
+      <created>1795933525728</created>
+      <option name="number" value="00143" />
+      <option name="presentableId" value="LOCAL-00143" />
+      <option name="project" value="LOCAL" />
+      <updated>1795933525729</updated>
+    </task>
+    <option name="localTasksCounter" value="144" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -798,7 +810,6 @@
     <ignored-roots>
       <path value="$PROJECT_DIR$/.." />
     </ignored-roots>
-    <MESSAGE value="Dichotomie of Longing update" />
     <MESSAGE value="Blurbs" />
     <MESSAGE value="Idoru Toei page update (promotion)" />
     <MESSAGE value="updates" />
@@ -823,6 +834,7 @@
     <MESSAGE value="progress bar in gold now" />
     <MESSAGE value="Hermes landing page" />
     <MESSAGE value="Hermes landing page rewrite" />
-    <option name="LAST_COMMIT_MESSAGE" value="Hermes landing page rewrite" />
+    <MESSAGE value="new Hermes APK" />
+    <option name="LAST_COMMIT_MESSAGE" value="new Hermes APK" />
   </component>
 </project>
