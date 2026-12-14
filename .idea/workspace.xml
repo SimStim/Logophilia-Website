@@ -4,9 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5472684e-ca05-4289-9d23-bfd482c66916" name="Changes" comment="rain">
+    <list default="true" id="5472684e-ca05-4289-9d23-bfd482c66916" name="Changes" comment="extend head uncached for rain">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/idoru.toei/rain.js" beforeDir="false" afterPath="$PROJECT_DIR$/content/idoru.toei/rain.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -100,23 +99,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.2043408418738892" />
-      <entry key="MS500" value="2.3370226481865064" />
-      <entry key="S2" value="4.154942621433946" />
-      <entry key="S5" value="7.517146818027898" />
-      <entry key="S10" value="12.530855572958597" />
-      <entry key="S30" value="26.877852138454436" />
-      <entry key="S60" value="36.738640616667894" />
-      <entry key="M2" value="46.464185322413954" />
-      <entry key="M5" value="78.56090818926366" />
-      <entry key="M10" value="153.21854598645166" />
-      <entry key="M15" value="242.04578657176322" />
-      <entry key="M30" value="530.0823776787236" />
-      <entry key="H1" value="1075.1837072250923" />
-      <entry key="H2" value="1990.4837328039675" />
-      <entry key="H4" value="3234.651770607229" />
-      <entry key="D1" value="5895.5892602601525" />
-      <entry key="W1" value="6750.536365237942" />
+      <entry key="MS100" value="1.0000000801942084" />
+      <entry key="MS500" value="1.0841829205154476" />
+      <entry key="S2" value="2.84853774167276" />
+      <entry key="S5" value="6.280042446212459" />
+      <entry key="S10" value="10.108467655164207" />
+      <entry key="S30" value="16.25602784626495" />
+      <entry key="S60" value="19.63816302190503" />
+      <entry key="M2" value="23.85226129406718" />
+      <entry key="M5" value="43.32298342029362" />
+      <entry key="M10" value="99.42709466468025" />
+      <entry key="M15" value="174.27834185386018" />
+      <entry key="M30" value="440.6881718098381" />
+      <entry key="H1" value="976.9093303655657" />
+      <entry key="H2" value="1898.1052297626895" />
+      <entry key="H4" value="3163.527050446934" />
+      <entry key="D1" value="5893.7850419331" />
+      <entry key="W1" value="6774.486557080738" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -124,37 +123,37 @@
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
       <entry key="S10" value="0.0" />
-      <entry key="S30" value="9.962370993822873E-180" />
-      <entry key="S60" value="6.4583076977779145E-90" />
-      <entry key="M2" value="5.535369239102064E-45" />
-      <entry key="M5" value="5.173035704373382E-18" />
-      <entry key="M10" value="5.0800320993963965E-9" />
-      <entry key="M15" value="5.051937906804037E-6" />
-      <entry key="M30" value="0.0050252670040348705" />
-      <entry key="H1" value="0.15855686700234048" />
-      <entry key="H2" value="0.9105929383636845" />
-      <entry key="H4" value="2.59892767419921" />
-      <entry key="D1" value="13.33670646763329" />
-      <entry key="W1" value="20.403247997528947" />
+      <entry key="S30" value="2.8097810356930477E-186" />
+      <entry key="S60" value="3.4298380636301554E-93" />
+      <entry key="M2" value="1.2756279827652464E-46" />
+      <entry key="M5" value="1.1449234552777385E-18" />
+      <entry key="M10" value="2.3899121921007307E-9" />
+      <entry key="M15" value="3.055870853424705E-6" />
+      <entry key="M30" value="0.003908387700210037" />
+      <entry key="H1" value="0.1398312705667056" />
+      <entry key="H2" value="0.8551334640381136" />
+      <entry key="H4" value="2.5185408864169343" />
+      <entry key="D1" value="13.267050881430226" />
+      <entry key="W1" value="20.38799051795182" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.0741122745439795" />
-      <entry key="MS500" value="2.2561639670259503" />
-      <entry key="S2" value="4.117206736350079" />
-      <entry key="S5" value="7.490550186560974" />
-      <entry key="S10" value="12.507527867179634" />
-      <entry key="S30" value="26.860853778272215" />
-      <entry key="S60" value="36.72720523552406" />
-      <entry key="M2" value="46.457150733449666" />
-      <entry key="M5" value="78.55657977518827" />
-      <entry key="M10" value="153.21445990201025" />
-      <entry key="M15" value="242.04112027492235" />
-      <entry key="M30" value="530.0809557648837" />
-      <entry key="H1" value="1075.334805935081" />
-      <entry key="H2" value="1991.3873884800462" />
-      <entry key="H4" value="3237.245051250732" />
-      <entry key="D1" value="5908.923824179321" />
-      <entry key="W1" value="6770.939228728948" />
+      <entry key="MS100" value="0.9460577214533173" />
+      <entry key="MS500" value="1.0720093284078631" />
+      <entry key="S2" value="2.8394591217005924" />
+      <entry key="S5" value="6.271764240933496" />
+      <entry key="S10" value="10.101348843466589" />
+      <entry key="S30" value="16.251686013018496" />
+      <entry key="S60" value="19.635403930465284" />
+      <entry key="M2" value="23.85045725057966" />
+      <entry key="M5" value="43.3212660192503" />
+      <entry key="M10" value="99.42477006858745" />
+      <entry key="M15" value="174.27524551511186" />
+      <entry key="M30" value="440.68692613113524" />
+      <entry key="H1" value="977.0425136353839" />
+      <entry key="H2" value="1898.9538129567034" />
+      <entry key="H4" value="3166.040101160575" />
+      <entry key="D1" value="5907.049958481278" />
+      <entry key="W1" value="6794.874162954533" />
     </decayedShown>
   </component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/usr/bin/php" />
@@ -378,15 +377,7 @@
       <workItem from="1795838186697" duration="4075000" />
       <workItem from="1795933409337" duration="150000" />
       <workItem from="1795980980916" duration="41000" />
-      <workItem from="1796010876544" duration="4486000" />
-    </task>
-    <task id="LOCAL-00096" summary="free loot page points to mnemonics signup (phplist) now.">
-      <option name="closed" value="true" />
-      <created>1780356933454</created>
-      <option name="number" value="00096" />
-      <option name="presentableId" value="LOCAL-00096" />
-      <option name="project" value="LOCAL" />
-      <updated>1780356933455</updated>
+      <workItem from="1796010876544" duration="5598000" />
     </task>
     <task id="LOCAL-00097" summary="Federation">
       <option name="closed" value="true" />
@@ -772,7 +763,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796014718254</updated>
     </task>
-    <option name="localTasksCounter" value="145" />
+    <task id="LOCAL-00145" summary="extend head uncached for rain">
+      <option name="closed" value="true" />
+      <created>1796015419986</created>
+      <option name="number" value="00145" />
+      <option name="presentableId" value="LOCAL-00145" />
+      <option name="project" value="LOCAL" />
+      <updated>1796015419986</updated>
+    </task>
+    <option name="localTasksCounter" value="146" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -810,7 +809,6 @@
     <ignored-roots>
       <path value="$PROJECT_DIR$/.." />
     </ignored-roots>
-    <MESSAGE value="Idoru Toei page update (promotion)" />
     <MESSAGE value="updates" />
     <MESSAGE value="fix typography" />
     <MESSAGE value="Nozomi" />
@@ -835,6 +833,7 @@
     <MESSAGE value="Hermes landing page rewrite" />
     <MESSAGE value="new Hermes APK" />
     <MESSAGE value="rain" />
-    <option name="LAST_COMMIT_MESSAGE" value="rain" />
+    <MESSAGE value="extend head uncached for rain" />
+    <option name="LAST_COMMIT_MESSAGE" value="extend head uncached for rain" />
   </component>
 </project>
