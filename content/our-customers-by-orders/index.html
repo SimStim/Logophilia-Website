@@ -53,17 +53,18 @@ polygonSeries.set("heatRules", [{
     key: "fill"
 }]);
 polygonSeries.data.setAll([
-    { id: "US", value: 13164 },
-    { id: "DE", value: 1560 },
-    { id: "CA", value: 749 },
-    { id: "GB", value: 3645 },
-    { id: "JP", value: 218 },
-    { id: "ES", value: 296 },
-    { id: "NL", value: 138 },
-    { id: "IT", value: 92 },
-    { id: "AU", value: 46 },
-    { id: "FR", value: 46 },
-    { id: "IN", value: 46 },
+    { id: "US", value: 52918 },
+    { id: "GB", value: 10175 },
+    { id: "CA", value: 3864 },
+    { id: "IT", value: 1408 },
+    { id: "DE", value: 690 },
+    { id: "IN", value: 593 },
+    { id: "FR", value: 446 },
+    { id: "ES", value: 370 },
+    { id: "JP", value: 136 },
+    { id: "NL", value: 135 },
+    { id: "AU", value: 66 },
+    { id: "BR", value: 11 },
 ]);
 polygonSeries.mapPolygons.template.events.on("pointerover", function(ev) {
     heatLegend.showValue(ev.target.dataItem.get("value"));

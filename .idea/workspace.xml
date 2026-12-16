@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5472684e-ca05-4289-9d23-bfd482c66916" name="Changes" comment="extend head uncached for rain">
+    <list default="true" id="5472684e-ca05-4289-9d23-bfd482c66916" name="Changes" comment="Logophilia Hermes 0.1.0">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/our-customers-by-orders/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/content/our-customers-by-orders/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -13,51 +14,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="ComposerSettings">
-    <execution>
-      <execution>
-        <execution>
-          <execution>
-            <execution>
-              <execution>
-                <execution>
-                  <execution>
-                    <execution>
-                      <execution>
-                        <execution>
-                          <execution>
-                            <execution>
-                              <execution>
-                                <execution>
-                                  <execution>
-                                    <execution>
-                                      <execution>
-                                        <execution>
-                                          <execution>
-                                            <execution>
-                                              <execution>
-                                                <execution />
-                                              </execution>
-                                            </execution>
-                                          </execution>
-                                        </execution>
-                                      </execution>
-                                    </execution>
-                                  </execution>
-                                </execution>
-                              </execution>
-                            </execution>
-                          </execution>
-                        </execution>
-                      </execution>
-                    </execution>
-                  </execution>
-                </execution>
-              </execution>
-            </execution>
-          </execution>
-        </execution>
-      </execution>
-    </execution>
+    <execution />
   </component>
   <component name="EmbeddingIndexingInfo">
     <option name="cachedIndexableFilesCount" value="4380" />
@@ -183,7 +140,7 @@
     "git.auto.fetch.suggestion.counter": "3",
     "junie.onboarding.icon.badge.shown": "true",
     "kronk.content.tree.expanded.paths": "",
-    "last_opened_file_path": "/home/Ed/Downloads/Screenshot_20261129_234329.png",
+    "last_opened_file_path": "/home/Ed/Nextcloud-Logophilia/Logophilia.eu/repo/website",
     "multi.workspaceId": "5abf89174a1ad575",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
@@ -217,8 +174,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-PS-263.8311.111" />
-        <option value="bundled-php-predefined-a98d8de5180a-e98621204811-com.jetbrains.php.sharedIndexes-PS-263.8311.111" />
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-PS-263.9005.32" />
+        <option value="bundled-php-predefined-a98d8de5180a-e98621204811-com.jetbrains.php.sharedIndexes-PS-263.9005.32" />
       </set>
     </attachedChunks>
   </component>
@@ -378,14 +335,8 @@
       <workItem from="1795933409337" duration="150000" />
       <workItem from="1795980980916" duration="41000" />
       <workItem from="1796010876544" duration="5598000" />
-    </task>
-    <task id="LOCAL-00097" summary="Federation">
-      <option name="closed" value="true" />
-      <created>1780462138017</created>
-      <option name="number" value="00097" />
-      <option name="presentableId" value="LOCAL-00097" />
-      <option name="project" value="LOCAL" />
-      <updated>1780462138017</updated>
+      <workItem from="1797211720301" duration="791000" />
+      <workItem from="1797412577423" duration="1549000" />
     </task>
     <task id="LOCAL-00098" summary="Federation: introduction, bio">
       <option name="closed" value="true" />
@@ -771,7 +722,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796015419986</updated>
     </task>
-    <option name="localTasksCounter" value="146" />
+    <task id="LOCAL-00146" summary="Logophilia Hermes 0.1.0">
+      <option name="closed" value="true" />
+      <created>1797211808005</created>
+      <option name="number" value="00146" />
+      <option name="presentableId" value="LOCAL-00146" />
+      <option name="project" value="LOCAL" />
+      <updated>1797211808006</updated>
+    </task>
+    <option name="localTasksCounter" value="147" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -809,7 +768,6 @@
     <ignored-roots>
       <path value="$PROJECT_DIR$/.." />
     </ignored-roots>
-    <MESSAGE value="updates" />
     <MESSAGE value="fix typography" />
     <MESSAGE value="Nozomi" />
     <MESSAGE value="4Q2026 initial" />
@@ -834,6 +792,7 @@
     <MESSAGE value="new Hermes APK" />
     <MESSAGE value="rain" />
     <MESSAGE value="extend head uncached for rain" />
-    <option name="LAST_COMMIT_MESSAGE" value="extend head uncached for rain" />
+    <MESSAGE value="Logophilia Hermes 0.1.0" />
+    <option name="LAST_COMMIT_MESSAGE" value="Logophilia Hermes 0.1.0" />
   </component>
 </project>
