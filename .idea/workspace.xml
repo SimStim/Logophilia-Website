@@ -4,13 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5472684e-ca05-4289-9d23-bfd482c66916" name="Changes" comment="update customers data">
-      <change afterPath="$PROJECT_DIR$/content/embers/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/static/files/LogophiliaEmbers-0.0.4.apk" afterDir="false" />
+    <list default="true" id="5472684e-ca05-4289-9d23-bfd482c66916" name="Changes" comment="Embers">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/config/_default/menus.en.toml" beforeDir="false" afterPath="$PROJECT_DIR$/config/_default/menus.en.toml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/hermes/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/content/hermes/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/static/files/app-release.apk" beforeDir="false" afterPath="$PROJECT_DIR$/static/files/LogophiliaHermes-0.1.0.apk" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -60,23 +55,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000004511154397" />
-      <entry key="MS500" value="1.0538204945814895" />
-      <entry key="S2" value="1.5617605494475333" />
-      <entry key="S5" value="2.384245016638772" />
-      <entry key="S10" value="3.2209449798040173" />
-      <entry key="S30" value="4.266006052100449" />
-      <entry key="S60" value="4.800849883009555" />
-      <entry key="M2" value="5.42989930100761" />
-      <entry key="M5" value="6.181395477990528" />
-      <entry key="M10" value="6.54870857385935" />
-      <entry key="M15" value="6.696964281928389" />
-      <entry key="M30" value="9.817245704445043" />
-      <entry key="H1" value="87.06454322033582" />
-      <entry key="H2" value="550.5930833653963" />
-      <entry key="H4" value="1700.7417768750379" />
-      <entry key="D1" value="5323.539577047097" />
-      <entry key="W1" value="6689.8733134602235" />
+      <entry key="MS100" value="1.003139924724044" />
+      <entry key="MS500" value="1.4639381817078232" />
+      <entry key="S2" value="2.3707267619877985" />
+      <entry key="S5" value="2.717716269049946" />
+      <entry key="S10" value="2.853173530929218" />
+      <entry key="S30" value="2.952399084327948" />
+      <entry key="S60" value="3.094685343085924" />
+      <entry key="M2" value="3.8457281553698808" />
+      <entry key="M5" value="5.9505426953352405" />
+      <entry key="M10" value="7.525778122060228" />
+      <entry key="M15" value="8.235100896568532" />
+      <entry key="M30" value="11.680427701201374" />
+      <entry key="H1" value="84.87212091997888" />
+      <entry key="H2" value="536.9235320040015" />
+      <entry key="H4" value="1677.7986187327383" />
+      <entry key="D1" value="5312.918548716402" />
+      <entry key="W1" value="6690.425344704059" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -84,37 +79,37 @@
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
       <entry key="S10" value="0.0" />
-      <entry key="S30" value="4.073696E-317" />
-      <entry key="S60" value="1.3059653596100724E-158" />
-      <entry key="M2" value="2.4891614045752677E-79" />
-      <entry key="M5" value="9.438610420598845E-32" />
-      <entry key="M10" value="6.861953156303902E-16" />
-      <entry key="M15" value="1.32998129286519E-10" />
-      <entry key="M30" value="2.57841551597265E-5" />
-      <entry key="H1" value="0.011357478879947546" />
-      <entry key="H2" value="0.24370964612773122" />
-      <entry key="H4" value="1.3445235520370737" />
-      <entry key="D1" value="11.949350391385163" />
-      <entry key="W1" value="20.085581467266373" />
+      <entry key="S30" value="2.545E-320" />
+      <entry key="S60" value="3.2639964466591697E-160" />
+      <entry key="M2" value="3.935157039402339E-80" />
+      <entry key="M5" value="4.5130657931128466E-32" />
+      <entry key="M10" value="4.744927171519099E-16" />
+      <entry key="M15" value="1.0400001461545573E-10" />
+      <entry key="M30" value="2.2800629624827903E-5" />
+      <entry key="H1" value="0.010680188181287647" />
+      <entry key="H2" value="0.2363312775007924" />
+      <entry key="H4" value="1.3240142396243533" />
+      <entry key="D1" value="11.918776329432687" />
+      <entry key="W1" value="20.078231727918677" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9592645490749738" />
-      <entry key="MS500" value="1.045017488875673" />
-      <entry key="S2" value="1.5583265200581844" />
-      <entry key="S5" value="2.382027089973416" />
-      <entry key="S10" value="3.2193813026070512" />
-      <entry key="S30" value="4.265284266138116" />
-      <entry key="S60" value="4.800412710951638" />
-      <entry key="M2" value="5.429620141189969" />
-      <entry key="M5" value="6.181251698184374" />
-      <entry key="M10" value="6.548628569488082" />
-      <entry key="M15" value="6.6969087064774975" />
-      <entry key="M30" value="9.817207265612232" />
-      <entry key="H1" value="87.07533823101335" />
-      <entry key="H2" value="550.8349057472009" />
-      <entry key="H4" value="1702.083353842424" />
-      <entry key="D1" value="5335.487001178528" />
-      <entry key="W1" value="6709.958515387509" />
+      <entry key="MS100" value="0.9893288890405422" />
+      <entry key="MS500" value="1.459678115503571" />
+      <entry key="S2" value="2.3688686847000677" />
+      <entry key="S5" value="2.716848252495701" />
+      <entry key="S10" value="2.852715000051941" />
+      <entry key="S30" value="2.952239946234831" />
+      <entry key="S60" value="3.0945943168099523" />
+      <entry key="M2" value="3.845643781395559" />
+      <entry key="M5" value="5.950457804532513" />
+      <entry key="M10" value="7.525714721362813" />
+      <entry key="M15" value="8.235052050742846" />
+      <entry key="M30" value="11.68039101547274" />
+      <entry key="H1" value="84.88227083455561" />
+      <entry key="H2" value="537.1580324807245" />
+      <entry key="H4" value="1679.1197309978716" />
+      <entry key="D1" value="5324.835403658325" />
+      <entry key="W1" value="6710.503197022856" />
     </decayedShown>
   </component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/usr/bin/php" />
@@ -130,35 +125,35 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "DefaultHtmlFileTemplate": "HTML File",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "git.auto.fetch.suggestion.counter": "3",
-    "junie.onboarding.icon.badge.shown": "true",
-    "kronk.content.tree.expanded.paths": "",
-    "last_opened_file_path": "/home/Ed/Nextcloud-Logophilia/Logophilia.eu/repo/website/static/files",
-    "multi.workspaceId": "5abf89174a1ad575",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "File.Encoding",
-    "to.speed.mode.migration.done": "true",
-    "two.files.diff.last.used.file": "/home/Ed/Nextcloud-Logophilia/Logophilia.eu/website/themes/blowfish/layouts/partials/head.html",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;git.auto.fetch.suggestion.counter&quot;: &quot;3&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kronk.content.tree.expanded.paths&quot;: &quot;&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/Ed/Nextcloud-Logophilia/Logophilia.eu/repo/website/static/files&quot;,
+    &quot;multi.workspaceId&quot;: &quot;5abf89174a1ad575&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;File.Encoding&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;two.files.diff.last.used.file&quot;: &quot;/home/Ed/Nextcloud-Logophilia/Logophilia.eu/website/themes/blowfish/layouts/partials/head.html&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/static/files" />
@@ -341,15 +336,8 @@
       <workItem from="1796010876544" duration="5598000" />
       <workItem from="1797211720301" duration="791000" />
       <workItem from="1797412577423" duration="1772000" />
-      <workItem from="1797459969855" duration="1285000" />
-    </task>
-    <task id="LOCAL-00099" summary="youtube playlists for some publications">
-      <option name="closed" value="true" />
-      <created>1780541647789</created>
-      <option name="number" value="00099" />
-      <option name="presentableId" value="LOCAL-00099" />
-      <option name="project" value="LOCAL" />
-      <updated>1780541647790</updated>
+      <workItem from="1797459969855" duration="2296000" />
+      <workItem from="1797483742666" duration="8000" />
     </task>
     <task id="LOCAL-00100" summary="youtube playlists for some publications; yourls now">
       <option name="closed" value="true" />
@@ -735,7 +723,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797414456433</updated>
     </task>
-    <option name="localTasksCounter" value="148" />
+    <task id="LOCAL-00148" summary="Embers">
+      <option name="closed" value="true" />
+      <created>1797472952324</created>
+      <option name="number" value="00148" />
+      <option name="presentableId" value="LOCAL-00148" />
+      <option name="project" value="LOCAL" />
+      <updated>1797472952325</updated>
+    </task>
+    <option name="localTasksCounter" value="149" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -773,7 +769,6 @@
     <ignored-roots>
       <path value="$PROJECT_DIR$/.." />
     </ignored-roots>
-    <MESSAGE value="Nozomi" />
     <MESSAGE value="4Q2026 initial" />
     <MESSAGE value="Nothing" />
     <MESSAGE value="tpsf-25" />
@@ -798,6 +793,7 @@
     <MESSAGE value="extend head uncached for rain" />
     <MESSAGE value="Logophilia Hermes 0.1.0" />
     <MESSAGE value="update customers data" />
-    <option name="LAST_COMMIT_MESSAGE" value="update customers data" />
+    <MESSAGE value="Embers" />
+    <option name="LAST_COMMIT_MESSAGE" value="Embers" />
   </component>
 </project>
