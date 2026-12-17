@@ -169,16 +169,22 @@ pageRef = "shipping-terms"
 weight = 74
 
 [[subnavigation]]
+name = "Embers"
+pre = 'android'
+pageRef = "embers"
+weight = 80
+
+[[subnavigation]]
 name = "Hermes"
 pre = 'android'
 pageRef = "hermes"
-weight = 80
+weight = 82
 
 [[subnavigation]]
 name = "Lea EPUB Anvil"
 pre = "github"
 url = "https://github.com/SimStim/Lea.git"
-weight = 82
+weight = 84
 
 # -- Footer Menu --
 # The footer menu is displayed at the bottom of the page, just before

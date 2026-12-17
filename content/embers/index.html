@@ -1,0 +1,42 @@
++++
+type = "page"
+draft = false
+title = 'Logophilia Embers'
++++
+<p>Embers is a quiet Android app for reading your Amazon KDP sales at a glance. It gathers your daily orders, KENP pages and royalty estimates into a private database on your phone and turns them into clear Day, Month, Ever and Log views that stay available offline.</p>
+
+<p><a class="button-link" href="/files/LogophiliaEmbers-0.0.4.apk" download>Download the Embers APK</a> — free, about 3.7 MB, Android 13 or newer.</p>
+
+<h2>How it works</h2>
+
+<p>Connect your KDP account through Amazon’s own sign-in page and Embers keeps a local record of your books’ activity. The <strong>Day</strong> card compares today with the two days before it; tap any day to see the titles that were active. <strong>Month</strong> shows this month beside the previous one with change percentages and a projection, while <strong>Ever</strong> sums your complete history. Both have a Detail/Visual switch: tidy tables on one side, reorderable cards on the other for bestseller ranks, royalties, KENP pages, top marketplaces and royalty sources. <strong>Log</strong> lays out one card per day and one row per title, with book covers, best paid sales rank, and colour-coded chips for orders and KENP pages. Tap a chip to expand paid orders, free orders and reads; tap a rank to see the day it was reached.</p>
+
+<p>Sync happens only when you ask for it, and only over an unmetered connection. Embers will not touch mobile data: if Android says the link is metered, the app waits until normal Wi-Fi returns. A successful sync waits ten minutes before offering another, and nothing runs in the background — no polling, no workers, no wake-ups. The top-bar sync control shows when a run can start, spins while it works, and explains why it is waiting when it cannot. While a sync is running, pressing Back offers a clear explanation before letting you leave; stopping early never loses data, and the next run picks up where it left off.</p>
+
+<p>The sync pulls daily and monthly order workbooks, daily and monthly royalty estimates, and historical Sales Rank from Author Central, so the figures you see are KDP’s own numbers gathered in one place. Raw downloaded files are kept verbatim in private app storage, and book covers are cached locally for offline viewing. Light, dark and system themes are built in, as are startup-view and card-order settings. Your phone does the quiet work; the numbers are yours to read whenever you like.</p>
+
+<h2>What it is not</h2>
+
+<p>Embers is an independent companion for Amazon KDP authors, not an official Amazon app, and it is not a replacement for KDP Reports. It currently works with the US KDP Reports site (<em>en_US</em>); other marketplaces are not supported yet. Royalty figures are KDP’s own estimates and can be revised as reports settle, so treat them as a faithful local view of what KDP reports rather than as an accounting ledger.</p>
+
+<p>It is also not a cloud service, a social feed or a background syncing tool. There is no account to register, no server of ours in the middle, and no stream of notifications. Everything you see comes from the data saved on your own phone.</p>
+
+<h2>Privacy</h2>
+
+<p>Your Amazon password is never seen or stored by Embers. You type it only into Amazon’s own page inside the app, and the app keeps only the post-login session cookie. Each host’s cookie header is stored separately and encrypted with a device-bound Android Keystore key, and nothing is copied to our servers. The app uses no ads, no analytics and no tracking of any kind; it speaks to Amazon’s own KDP and Author Central services only during a manual sync, with cover images fetched from Amazon’s image CDN.</p>
+
+<p>Your sales data lives in private app storage on the device and is excluded from Android cloud backups. Disconnecting removes the saved sign-in and WebView cookies while leaving your local sales history intact; only you decide when to remove the app and its data.</p>
+
+<h2>Getting started</h2>
+
+<p>Embers is distributed directly from this site rather than through an app store. Any phone running Android 13 or newer (roughly anything from 2022 onward) is supported.</p>
+
+<ol>
+<li><a href="/files/LogophiliaEmbers-0.0.4.apk" download>Download the Embers APK</a>.</li>
+<li>Open the downloaded file and approve Android’s one-time prompt allowing your browser to install apps.</li>
+<li>Open Embers, tap the sync icon in the top bar to open the Sync page, choose <strong>Connect KDP</strong>, and sign in on Amazon’s page. Back on the Sync page, tap <strong>Sync now</strong> over Wi-Fi. Once the first synced data has arrived, every view works offline.</li>
+</ol>
+
+<p>That manual installation is needed only once. Future versions are posted here; a newer APK can be installed over the existing app while keeping your local data and saved session. There is no automatic update check and no silent update in the background.</p>
+
+<p><em>Logophilia</em> is Greek for the love of words. An ember is the small, steady glow left after the fire — enough to keep watch over your books without asking for attention. This small namesake keeps that glow on your own phone: no account, no cloud, no analytics, just your books and their numbers.</p>
