@@ -5,9 +5,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5472684e-ca05-4289-9d23-bfd482c66916" name="Changes" comment="Embers page Hydrogen update">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-    </list>
+    <list default="true" id="5472684e-ca05-4289-9d23-bfd482c66916" name="Changes" comment="Embers 0.0.6" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -56,23 +54,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0028106188892862" />
-      <entry key="MS500" value="1.4666450260013073" />
-      <entry key="S2" value="3.5480990178229757" />
-      <entry key="S5" value="5.164359577726579" />
-      <entry key="S10" value="5.98041574634354" />
-      <entry key="S30" value="6.828357369623874" />
-      <entry key="S60" value="7.646188477940924" />
-      <entry key="M2" value="11.038817839749479" />
-      <entry key="M5" value="34.223625990851396" />
-      <entry key="M10" value="63.89640538173823" />
-      <entry key="M15" value="80.40958968164531" />
-      <entry key="M30" value="103.98534780189262" />
-      <entry key="H1" value="178.28418898918937" />
-      <entry key="H2" value="603.952917394721" />
-      <entry key="H4" value="1720.0545452372369" />
-      <entry key="D1" value="5392.853664213807" />
-      <entry key="W1" value="6804.035748308833" />
+      <entry key="MS100" value="1.1461934254022759" />
+      <entry key="MS500" value="2.145156385911432" />
+      <entry key="S2" value="2.7367005573248653" />
+      <entry key="S5" value="2.8899340166440135" />
+      <entry key="S10" value="2.9441424989682856" />
+      <entry key="S30" value="2.9811943899048154" />
+      <entry key="S60" value="2.9905736853693607" />
+      <entry key="M2" value="2.995282527177637" />
+      <entry key="M5" value="3.0606749992055864" />
+      <entry key="M10" value="5.731024409900499" />
+      <entry key="M15" value="12.831344914900768" />
+      <entry key="M30" value="39.360918247411384" />
+      <entry key="H1" value="108.42543671871069" />
+      <entry key="H2" value="467.42931381287343" />
+      <entry key="H4" value="1511.3443984280846" />
+      <entry key="D1" value="5279.0838194498065" />
+      <entry key="W1" value="6785.791247986139" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -81,36 +79,36 @@
       <entry key="S5" value="0.0" />
       <entry key="S10" value="0.0" />
       <entry key="S30" value="0.0" />
-      <entry key="S60" value="5.387427792073895E-165" />
-      <entry key="M2" value="1.5987404411620332E-82" />
-      <entry key="M5" value="4.9888221515057654E-33" />
-      <entry key="M10" value="1.5775848590802414E-16" />
-      <entry key="M15" value="4.9912445922597836E-11" />
-      <entry key="M30" value="1.57955432165147E-5" />
-      <entry key="H1" value="0.008889406533538006" />
-      <entry key="H2" value="0.2156096199808497" />
-      <entry key="H4" value="1.2646376921509492" />
-      <entry key="D1" value="11.827979979220638" />
-      <entry key="W1" value="20.05630941204952" />
+      <entry key="S60" value="1.099955527218414E-178" />
+      <entry key="M2" value="2.2844138937428E-89" />
+      <entry key="M5" value="9.120040242744661E-36" />
+      <entry key="M10" value="6.7451575143719426E-18" />
+      <entry key="M15" value="6.10297742647737E-12" />
+      <entry key="M30" value="5.523330381079458E-6" />
+      <entry key="H1" value="0.005256612890302694" />
+      <entry key="H2" value="0.1658000846652944" />
+      <entry key="H4" value="1.1089818250664318" />
+      <entry key="D1" value="11.5718722866292" />
+      <entry key="W1" value="19.99368683498859" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9889854816828931" />
-      <entry key="MS500" value="1.4619303955883953" />
-      <entry key="S2" value="3.5445163414942846" />
-      <entry key="S5" value="5.162118039366281" />
-      <entry key="S10" value="5.97908153877556" />
-      <entry key="S30" value="6.82747199328778" />
-      <entry key="S60" value="7.645157982176882" />
-      <entry key="M2" value="11.037850353330352" />
-      <entry key="M5" value="34.22281280268656" />
-      <entry key="M10" value="63.895769694057165" />
-      <entry key="M15" value="80.40908089963925" />
-      <entry key="M30" value="103.98503086596531" />
-      <entry key="H1" value="178.2924764453461" />
-      <entry key="H2" value="604.1667723526137" />
-      <entry key="H4" value="1721.3163678276198" />
-      <entry key="D1" value="5404.679730077047" />
-      <entry key="W1" value="6824.091677669968" />
+      <entry key="MS100" value="1.130413441806994" />
+      <entry key="MS500" value="2.13921698706834" />
+      <entry key="S2" value="2.7348042783256625" />
+      <entry key="S5" value="2.8891328678656927" />
+      <entry key="S10" value="2.9437343824429556" />
+      <entry key="S30" value="2.981056632655304" />
+      <entry key="S60" value="2.9905045892436513" />
+      <entry key="M2" value="2.9952479243968444" />
+      <entry key="M5" value="3.060659658438064" />
+      <entry key="M10" value="5.730990301013237" />
+      <entry key="M15" value="12.831278084255496" />
+      <entry key="M30" value="39.360805112116196" />
+      <entry key="H1" value="108.43033622238319" />
+      <entry key="H2" value="467.5937640150033" />
+      <entry key="H4" value="1512.450911354784" />
+      <entry key="D1" value="5290.653819018097" />
+      <entry key="W1" value="6805.784555949983" />
     </decayedShown>
   </component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/usr/bin/php" />
@@ -341,15 +339,7 @@
       <workItem from="1797483742666" duration="8000" />
       <workItem from="1797486887096" duration="188000" />
       <workItem from="1797487464031" duration="84000" />
-      <workItem from="1797554566142" duration="3241000" />
-    </task>
-    <task id="LOCAL-00103" summary="new cookie monster to match house style">
-      <option name="closed" value="true" />
-      <created>1780631979836</created>
-      <option name="number" value="00103" />
-      <option name="presentableId" value="LOCAL-00103" />
-      <option name="project" value="LOCAL" />
-      <updated>1780631979836</updated>
+      <workItem from="1797554566142" duration="3302000" />
     </task>
     <task id="LOCAL-00104" summary="Federation: blurbs; Auf zwei Planeten initial">
       <option name="closed" value="true" />
@@ -735,7 +725,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797558138646</updated>
     </task>
-    <option name="localTasksCounter" value="152" />
+    <task id="LOCAL-00152" summary="Embers 0.0.6">
+      <option name="closed" value="true" />
+      <created>1797560865743</created>
+      <option name="number" value="00152" />
+      <option name="presentableId" value="LOCAL-00152" />
+      <option name="project" value="LOCAL" />
+      <updated>1797560865743</updated>
+    </task>
+    <option name="localTasksCounter" value="153" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -773,7 +771,6 @@
     <ignored-roots>
       <path value="$PROJECT_DIR$/.." />
     </ignored-roots>
-    <MESSAGE value="tpsf-25, updated Amazon link to pre-order" />
     <MESSAGE value="hugo upgrade, wrangler version addition" />
     <MESSAGE value="wrangler version addition" />
     <MESSAGE value="added lea schema url" />
@@ -798,6 +795,7 @@
     <MESSAGE value="Embers 0.0.5" />
     <MESSAGE value="Embers 0.0.5; updated Android version" />
     <MESSAGE value="Embers page Hydrogen update" />
-    <option name="LAST_COMMIT_MESSAGE" value="Embers page Hydrogen update" />
+    <MESSAGE value="Embers 0.0.6" />
+    <option name="LAST_COMMIT_MESSAGE" value="Embers 0.0.6" />
   </component>
 </project>
