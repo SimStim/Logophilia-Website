@@ -5,9 +5,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5472684e-ca05-4289-9d23-bfd482c66916" name="Changes" comment="Embers 0.0.5; updated Android version">
+    <list default="true" id="5472684e-ca05-4289-9d23-bfd482c66916" name="Changes" comment="Embers page Hydrogen update">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/embers/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/content/embers/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -57,23 +56,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.007140354470308" />
-      <entry key="MS500" value="1.502942837084158" />
-      <entry key="S2" value="4.244596624630162" />
-      <entry key="S5" value="9.222874463961249" />
-      <entry key="S10" value="15.337907542605283" />
-      <entry key="S30" value="30.812567121789293" />
-      <entry key="S60" value="48.523355034297786" />
-      <entry key="M2" value="69.41256302613144" />
-      <entry key="M5" value="92.65676048789801" />
-      <entry key="M10" value="104.57705488533817" />
-      <entry key="M15" value="109.41648039527021" />
-      <entry key="M30" value="117.10850017561567" />
-      <entry key="H1" value="187.787507165037" />
-      <entry key="H2" value="627.3333549001302" />
-      <entry key="H4" value="1757.4163407700166" />
-      <entry key="D1" value="5407.412591389658" />
-      <entry key="W1" value="6798.455196182574" />
+      <entry key="MS100" value="1.0028106188892862" />
+      <entry key="MS500" value="1.4666450260013073" />
+      <entry key="S2" value="3.5480990178229757" />
+      <entry key="S5" value="5.164359577726579" />
+      <entry key="S10" value="5.98041574634354" />
+      <entry key="S30" value="6.828357369623874" />
+      <entry key="S60" value="7.646188477940924" />
+      <entry key="M2" value="11.038817839749479" />
+      <entry key="M5" value="34.223625990851396" />
+      <entry key="M10" value="63.89640538173823" />
+      <entry key="M15" value="80.40958968164531" />
+      <entry key="M30" value="103.98534780189262" />
+      <entry key="H1" value="178.28418898918937" />
+      <entry key="H2" value="603.952917394721" />
+      <entry key="H4" value="1720.0545452372369" />
+      <entry key="D1" value="5392.853664213807" />
+      <entry key="W1" value="6804.035748308833" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -81,37 +80,37 @@
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
       <entry key="S10" value="0.0" />
-      <entry key="S30" value="9.9E-324" />
-      <entry key="S60" value="3.7828642614283654E-162" />
-      <entry key="M2" value="4.236406333948756E-81" />
-      <entry key="M5" value="1.850486329192295E-32" />
-      <entry key="M10" value="3.0383420137125505E-16" />
-      <entry key="M15" value="7.726298314815275E-11" />
-      <entry key="M30" value="1.965241271026554E-5" />
-      <entry key="H1" value="0.009915472694336335" />
-      <entry key="H2" value="0.22771333381160241" />
-      <entry key="H4" value="1.2996496238165485" />
-      <entry key="D1" value="11.881937803007432" />
-      <entry key="W1" value="20.06935456885885" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="5.387427792073895E-165" />
+      <entry key="M2" value="1.5987404411620332E-82" />
+      <entry key="M5" value="4.9888221515057654E-33" />
+      <entry key="M10" value="1.5775848590802414E-16" />
+      <entry key="M15" value="4.9912445922597836E-11" />
+      <entry key="M30" value="1.57955432165147E-5" />
+      <entry key="H1" value="0.008889406533538006" />
+      <entry key="H2" value="0.2156096199808497" />
+      <entry key="H4" value="1.2646376921509492" />
+      <entry key="D1" value="11.827979979220638" />
+      <entry key="W1" value="20.05630941204952" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.97964835551246" />
-      <entry key="MS500" value="1.4953169178383532" />
-      <entry key="S2" value="4.239542819068192" />
-      <entry key="S5" value="9.218400607488066" />
-      <entry key="S10" value="15.3341273946589" />
-      <entry key="S30" value="30.80993844640327" />
-      <entry key="S60" value="48.52111733061317" />
-      <entry key="M2" value="69.41076793484315" />
-      <entry key="M5" value="92.65566833316122" />
-      <entry key="M10" value="104.57639691145245" />
-      <entry key="M15" value="109.41600934071216" />
-      <entry key="M30" value="117.10823855496403" />
-      <entry key="H1" value="187.79681196815142" />
-      <entry key="H2" value="627.5592441432393" />
-      <entry key="H4" value="1758.7131115753712" />
-      <entry key="D1" value="5419.292608671744" />
-      <entry key="W1" value="6818.524170784715" />
+      <entry key="MS100" value="0.9889854816828931" />
+      <entry key="MS500" value="1.4619303955883953" />
+      <entry key="S2" value="3.5445163414942846" />
+      <entry key="S5" value="5.162118039366281" />
+      <entry key="S10" value="5.97908153877556" />
+      <entry key="S30" value="6.82747199328778" />
+      <entry key="S60" value="7.645157982176882" />
+      <entry key="M2" value="11.037850353330352" />
+      <entry key="M5" value="34.22281280268656" />
+      <entry key="M10" value="63.895769694057165" />
+      <entry key="M15" value="80.40908089963925" />
+      <entry key="M30" value="103.98503086596531" />
+      <entry key="H1" value="178.2924764453461" />
+      <entry key="H2" value="604.1667723526137" />
+      <entry key="H4" value="1721.3163678276198" />
+      <entry key="D1" value="5404.679730077047" />
+      <entry key="W1" value="6824.091677669968" />
     </decayedShown>
   </component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/usr/bin/php" />
@@ -342,15 +341,7 @@
       <workItem from="1797483742666" duration="8000" />
       <workItem from="1797486887096" duration="188000" />
       <workItem from="1797487464031" duration="84000" />
-      <workItem from="1797554566142" duration="1858000" />
-    </task>
-    <task id="LOCAL-00102" summary="new cookie monster to match house style">
-      <option name="closed" value="true" />
-      <created>1780631602006</created>
-      <option name="number" value="00102" />
-      <option name="presentableId" value="LOCAL-00102" />
-      <option name="project" value="LOCAL" />
-      <updated>1780631602006</updated>
+      <workItem from="1797554566142" duration="3241000" />
     </task>
     <task id="LOCAL-00103" summary="new cookie monster to match house style">
       <option name="closed" value="true" />
@@ -736,7 +727,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797487541849</updated>
     </task>
-    <option name="localTasksCounter" value="151" />
+    <task id="LOCAL-00151" summary="Embers page Hydrogen update">
+      <option name="closed" value="true" />
+      <created>1797558138645</created>
+      <option name="number" value="00151" />
+      <option name="presentableId" value="LOCAL-00151" />
+      <option name="project" value="LOCAL" />
+      <updated>1797558138646</updated>
+    </task>
+    <option name="localTasksCounter" value="152" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -774,7 +773,6 @@
     <ignored-roots>
       <path value="$PROJECT_DIR$/.." />
     </ignored-roots>
-    <MESSAGE value="tpsf-25" />
     <MESSAGE value="tpsf-25, updated Amazon link to pre-order" />
     <MESSAGE value="hugo upgrade, wrangler version addition" />
     <MESSAGE value="wrangler version addition" />
@@ -799,6 +797,7 @@
     <MESSAGE value="Embers" />
     <MESSAGE value="Embers 0.0.5" />
     <MESSAGE value="Embers 0.0.5; updated Android version" />
-    <option name="LAST_COMMIT_MESSAGE" value="Embers 0.0.5; updated Android version" />
+    <MESSAGE value="Embers page Hydrogen update" />
+    <option name="LAST_COMMIT_MESSAGE" value="Embers page Hydrogen update" />
   </component>
 </project>
