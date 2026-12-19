@@ -5,8 +5,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5472684e-ca05-4289-9d23-bfd482c66916" name="Changes" comment="404 page design fix">
-      <change beforePath="$PROJECT_DIR$/content/hermes/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/content/hermes.html" afterDir="false" />
+    <list default="true" id="5472684e-ca05-4289-9d23-bfd482c66916" name="Changes" comment="Hermes Privacy Policy, again">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -56,23 +56,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0415319559601142" />
-      <entry key="MS500" value="2.1212589903704497" />
-      <entry key="S2" value="5.356778334429154" />
-      <entry key="S5" value="10.757117250689694" />
-      <entry key="S10" value="17.592630321547606" />
-      <entry key="S30" value="27.776452605880305" />
-      <entry key="S60" value="34.11510404876582" />
-      <entry key="M2" value="46.95498833980121" />
-      <entry key="M5" value="72.22163142387801" />
-      <entry key="M10" value="91.4441080195913" />
-      <entry key="M15" value="103.37901335103552" />
-      <entry key="M30" value="132.56641768775845" />
-      <entry key="H1" value="197.880609725871" />
-      <entry key="H2" value="520.0369776075025" />
-      <entry key="H4" value="1516.8456247695192" />
-      <entry key="D1" value="5335.15252692467" />
-      <entry key="W1" value="6902.151604349324" />
+      <entry key="MS100" value="1.0301299307471388" />
+      <entry key="MS500" value="1.9608881395474973" />
+      <entry key="S2" value="4.79932486057028" />
+      <entry key="S5" value="7.041066005775956" />
+      <entry key="S10" value="8.287475549619796" />
+      <entry key="S30" value="10.113307415299127" />
+      <entry key="S60" value="15.277260192465867" />
+      <entry key="M2" value="28.86589124403237" />
+      <entry key="M5" value="60.25851040412786" />
+      <entry key="M10" value="86.3000864707104" />
+      <entry key="M15" value="101.62904061680959" />
+      <entry key="M30" value="134.80959955375494" />
+      <entry key="H1" value="202.00710711658132" />
+      <entry key="H2" value="522.2656420714084" />
+      <entry key="H4" value="1515.4719572390109" />
+      <entry key="D1" value="5338.4648220885565" />
+      <entry key="W1" value="6910.914954708168" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -81,36 +81,36 @@
       <entry key="S5" value="0.0" />
       <entry key="S10" value="0.0" />
       <entry key="S30" value="0.0" />
-      <entry key="S60" value="1.878131460745837E-187" />
-      <entry key="M2" value="9.439526793281258E-94" />
-      <entry key="M5" value="1.6086698673337558E-37" />
-      <entry key="M10" value="8.958332586408663E-19" />
-      <entry key="M15" value="1.5886631466545496E-12" />
-      <entry key="M30" value="2.8180328426886986E-6" />
-      <entry key="H1" value="0.0037547282484257888" />
-      <entry key="H2" value="0.14012673572430182" />
-      <entry key="H4" value="1.0195125053577212" />
-      <entry key="D1" value="11.410770919996931" />
-      <entry key="W1" value="19.95368348394062" />
+      <entry key="S60" value="3.085546728903948E-188" />
+      <entry key="M2" value="3.826073367543827E-94" />
+      <entry key="M5" value="1.1209549394021613E-37" />
+      <entry key="M10" value="7.478040209378781E-19" />
+      <entry key="M15" value="1.4084417720443944E-12" />
+      <entry key="M30" value="2.6533808369603353E-6" />
+      <entry key="H1" value="0.0036433867875394575" />
+      <entry key="H2" value="0.13803346487915122" />
+      <entry key="H4" value="1.0118689034444064" />
+      <entry key="D1" value="11.396467824507127" />
+      <entry key="W1" value="19.950108504792812" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.0130512443898585" />
-      <entry key="MS500" value="2.109684584733115" />
-      <entry key="S2" value="5.349738403521275" />
-      <entry key="S5" value="10.74811313101053" />
-      <entry key="S10" value="17.58168131671015" />
-      <entry key="S30" value="27.768982638235567" />
-      <entry key="S60" value="34.110380557435526" />
-      <entry key="M2" value="46.95192362683982" />
-      <entry key="M5" value="72.21987247798845" />
-      <entry key="M10" value="91.44294458055609" />
-      <entry key="M15" value="103.37809572901108" />
-      <entry key="M30" value="132.56580730250144" />
-      <entry key="H1" value="197.88379564773174" />
-      <entry key="H2" value="520.1757952062015" />
-      <entry key="H4" value="1517.862780260502" />
-      <entry key="D1" value="5346.561436180333" />
-      <entry key="W1" value="6922.104907562938" />
+      <entry key="MS100" value="0.9952531223050365" />
+      <entry key="MS500" value="1.9435134827441036" />
+      <entry key="S2" value="4.638233648994107" />
+      <entry key="S5" value="6.817656386610678" />
+      <entry key="S10" value="8.113752941227098" />
+      <entry key="S30" value="10.034870072884049" />
+      <entry key="S60" value="15.234278202710172" />
+      <entry key="M2" value="28.842726464391323" />
+      <entry key="M5" value="60.248312606528295" />
+      <entry key="M10" value="86.29459482119569" />
+      <entry key="M15" value="101.6252057677195" />
+      <entry key="M30" value="134.80751031751592" />
+      <entry key="H1" value="202.00944034182814" />
+      <entry key="H2" value="522.4020066030074" />
+      <entry key="H4" value="1516.4812970626006" />
+      <entry key="D1" value="5349.85939895109" />
+      <entry key="W1" value="6930.86467849182" />
     </decayedShown>
   </component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/usr/bin/php" />
@@ -344,15 +344,8 @@
       <workItem from="1797554566142" duration="3302000" />
       <workItem from="1797577892018" duration="59000" />
       <workItem from="1797643810120" duration="83000" />
-      <workItem from="1797644418732" duration="1815000" />
-    </task>
-    <task id="LOCAL-00109" summary="issn fix">
-      <option name="closed" value="true" />
-      <created>1781414463022</created>
-      <option name="number" value="00109" />
-      <option name="presentableId" value="LOCAL-00109" />
-      <option name="project" value="LOCAL" />
-      <updated>1781414463023</updated>
+      <workItem from="1797644418732" duration="3103000" />
+      <workItem from="1797652770402" duration="25000" />
     </task>
     <task id="LOCAL-00110" summary="OST 2024, 2025 added to free loot">
       <option name="closed" value="true" />
@@ -738,7 +731,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797645970349</updated>
     </task>
-    <option name="localTasksCounter" value="158" />
+    <task id="LOCAL-00158" summary="Hermes Privacy Policy, again">
+      <option name="closed" value="true" />
+      <created>1797646305623</created>
+      <option name="number" value="00158" />
+      <option name="presentableId" value="LOCAL-00158" />
+      <option name="project" value="LOCAL" />
+      <updated>1797646305623</updated>
+    </task>
+    <option name="localTasksCounter" value="159" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -776,7 +777,6 @@
     <ignored-roots>
       <path value="$PROJECT_DIR$/.." />
     </ignored-roots>
-    <MESSAGE value="TPSF 2026: initial&#10;TPSF 4Q2026: refresh" />
     <MESSAGE value="Free Loot page: generate download list dynamically from JSON returned by API call." />
     <MESSAGE value="tpsf-27: new cover" />
     <MESSAGE value="tpsf-27: small fix to cover" />
@@ -801,6 +801,7 @@
     <MESSAGE value="Hermes 0.1.1" />
     <MESSAGE value="Hermes 0.1.1 Privacy Policy" />
     <MESSAGE value="404 page design fix" />
-    <option name="LAST_COMMIT_MESSAGE" value="404 page design fix" />
+    <MESSAGE value="Hermes Privacy Policy, again" />
+    <option name="LAST_COMMIT_MESSAGE" value="Hermes Privacy Policy, again" />
   </component>
 </project>
