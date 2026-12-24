@@ -5,8 +5,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5472684e-ca05-4289-9d23-bfd482c66916" name="Changes" comment="Hermes Privacy Policy, again">
+    <list default="true" id="5472684e-ca05-4289-9d23-bfd482c66916" name="Changes" comment="D-U-N-S® Number">
+      <change afterPath="$PROJECT_DIR$/content/embers/privacy/index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/embers/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/content/embers.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -56,23 +58,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0301299307471388" />
-      <entry key="MS500" value="1.9608881395474973" />
-      <entry key="S2" value="4.79932486057028" />
-      <entry key="S5" value="7.041066005775956" />
-      <entry key="S10" value="8.287475549619796" />
-      <entry key="S30" value="10.113307415299127" />
-      <entry key="S60" value="15.277260192465867" />
-      <entry key="M2" value="28.86589124403237" />
-      <entry key="M5" value="60.25851040412786" />
-      <entry key="M10" value="86.3000864707104" />
-      <entry key="M15" value="101.62904061680959" />
-      <entry key="M30" value="134.80959955375494" />
-      <entry key="H1" value="202.00710711658132" />
-      <entry key="H2" value="522.2656420714084" />
-      <entry key="H4" value="1515.4719572390109" />
-      <entry key="D1" value="5338.4648220885565" />
-      <entry key="W1" value="6910.914954708168" />
+      <entry key="MS100" value="1.0002231499818772" />
+      <entry key="MS500" value="1.2460919679707276" />
+      <entry key="S2" value="3.1734497952863654" />
+      <entry key="S5" value="6.188435838031751" />
+      <entry key="S10" value="10.863127176800404" />
+      <entry key="S30" value="30.67393278407458" />
+      <entry key="S60" value="55.20194154830223" />
+      <entry key="M2" value="82.7937636399477" />
+      <entry key="M5" value="110.74870854478775" />
+      <entry key="M10" value="130.1118900688039" />
+      <entry key="M15" value="147.39606660441754" />
+      <entry key="M30" value="192.7784931423008" />
+      <entry key="H1" value="270.7874424597556" />
+      <entry key="H2" value="564.284908347039" />
+      <entry key="H4" value="1508.0867284797305" />
+      <entry key="D1" value="5388.672792526981" />
+      <entry key="W1" value="7034.195742760243" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -81,36 +83,36 @@
       <entry key="S5" value="0.0" />
       <entry key="S10" value="0.0" />
       <entry key="S30" value="0.0" />
-      <entry key="S60" value="3.085546728903948E-188" />
-      <entry key="M2" value="3.826073367543827E-94" />
-      <entry key="M5" value="1.1209549394021613E-37" />
-      <entry key="M10" value="7.478040209378781E-19" />
-      <entry key="M15" value="1.4084417720443944E-12" />
-      <entry key="M30" value="2.6533808369603353E-6" />
-      <entry key="H1" value="0.0036433867875394575" />
-      <entry key="H2" value="0.13803346487915122" />
-      <entry key="H4" value="1.0118689034444064" />
-      <entry key="D1" value="11.396467824507127" />
-      <entry key="W1" value="19.950108504792812" />
+      <entry key="S60" value="7.965611882367138E-199" />
+      <entry key="M2" value="1.9440024175056334E-99" />
+      <entry key="M5" value="8.549989035775515E-40" />
+      <entry key="M10" value="6.53095208346643E-20" />
+      <entry key="M15" value="2.7724562268165216E-13" />
+      <entry key="M30" value="1.177233165579812E-6" />
+      <entry key="H1" value="0.002426815327809092" />
+      <entry key="H2" value="0.11265490736255611" />
+      <entry key="H4" value="0.9141282111397087" />
+      <entry key="D1" value="11.205143234564384" />
+      <entry key="W1" value="19.90191440334292" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9952531223050365" />
-      <entry key="MS500" value="1.9435134827441036" />
-      <entry key="S2" value="4.638233648994107" />
-      <entry key="S5" value="6.817656386610678" />
-      <entry key="S10" value="8.113752941227098" />
-      <entry key="S30" value="10.034870072884049" />
-      <entry key="S60" value="15.234278202710172" />
-      <entry key="M2" value="28.842726464391323" />
-      <entry key="M5" value="60.248312606528295" />
-      <entry key="M10" value="86.29459482119569" />
-      <entry key="M15" value="101.6252057677195" />
-      <entry key="M30" value="134.80751031751592" />
-      <entry key="H1" value="202.00944034182814" />
-      <entry key="H2" value="522.4020066030074" />
-      <entry key="H4" value="1516.4812970626006" />
-      <entry key="D1" value="5349.85939895109" />
-      <entry key="W1" value="6930.86467849182" />
+      <entry key="MS100" value="0.9728735050282398" />
+      <entry key="MS500" value="1.2394989657031128" />
+      <entry key="S2" value="3.169414820426719" />
+      <entry key="S5" value="6.1852080917466985" />
+      <entry key="S10" value="10.860157771071341" />
+      <entry key="S30" value="30.66940705568783" />
+      <entry key="S60" value="55.19680945031997" />
+      <entry key="M2" value="82.78959979739764" />
+      <entry key="M5" value="110.74633082721336" />
+      <entry key="M10" value="130.11000816254028" />
+      <entry key="M15" value="147.39423342744706" />
+      <entry key="M30" value="192.7768845945406" />
+      <entry key="H1" value="270.78859482761504" />
+      <entry key="H2" value="564.3959800876193" />
+      <entry key="H4" value="1508.998455536102" />
+      <entry key="D1" value="5399.876056265409" />
+      <entry key="W1" value="7054.097270451999" />
     </decayedShown>
   </component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/usr/bin/php" />
@@ -140,7 +142,7 @@
     &quot;git.auto.fetch.suggestion.counter&quot;: &quot;3&quot;,
     &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
     &quot;kronk.content.tree.expanded.paths&quot;: &quot;&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/Ed/Nextcloud-Logophilia/Logophilia.eu/repo/website/content/hermes&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/Ed/Nextcloud-Logophilia/Logophilia.eu/repo/website/content/embers&quot;,
     &quot;multi.workspaceId&quot;: &quot;5abf89174a1ad575&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
@@ -157,18 +159,18 @@
 }</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/content/embers" />
       <recent name="$PROJECT_DIR$/content/hermes" />
       <recent name="$PROJECT_DIR$/static/files" />
       <recent name="$PROJECT_DIR$/content" />
       <recent name="$PROJECT_DIR$/assets/files" />
-      <recent name="$PROJECT_DIR$/assets" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/content" />
       <recent name="$PROJECT_DIR$/content/hermes/privacy" />
       <recent name="$PROJECT_DIR$/content/hermes" />
       <recent name="$PROJECT_DIR$/assets/files" />
       <recent name="$PROJECT_DIR$/assets/icons" />
-      <recent name="$PROJECT_DIR$/content" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -346,14 +348,11 @@
       <workItem from="1797643810120" duration="83000" />
       <workItem from="1797644418732" duration="3103000" />
       <workItem from="1797652770402" duration="25000" />
-    </task>
-    <task id="LOCAL-00110" summary="OST 2024, 2025 added to free loot">
-      <option name="closed" value="true" />
-      <created>1781471323230</created>
-      <option name="number" value="00110" />
-      <option name="presentableId" value="LOCAL-00110" />
-      <option name="project" value="LOCAL" />
-      <updated>1781471323230</updated>
+      <workItem from="1797654146577" duration="256000" />
+      <workItem from="1797714344114" duration="10000" />
+      <workItem from="1797943196515" duration="631000" />
+      <workItem from="1797984520245" duration="1210000" />
+      <workItem from="1798073190550" duration="2219000" />
     </task>
     <task id="LOCAL-00111" summary="Kurd Laßwitz biography">
       <option name="closed" value="true" />
@@ -739,7 +738,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797646305623</updated>
     </task>
-    <option name="localTasksCounter" value="159" />
+    <task id="LOCAL-00159" summary="D-U-N-S® Number">
+      <option name="closed" value="true" />
+      <created>1797654395099</created>
+      <option name="number" value="00159" />
+      <option name="presentableId" value="LOCAL-00159" />
+      <option name="project" value="LOCAL" />
+      <updated>1797654395099</updated>
+    </task>
+    <option name="localTasksCounter" value="160" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -777,7 +784,6 @@
     <ignored-roots>
       <path value="$PROJECT_DIR$/.." />
     </ignored-roots>
-    <MESSAGE value="Free Loot page: generate download list dynamically from JSON returned by API call." />
     <MESSAGE value="tpsf-27: new cover" />
     <MESSAGE value="tpsf-27: small fix to cover" />
     <MESSAGE value="tpsf-27: terms of surrender" />
@@ -802,6 +808,7 @@
     <MESSAGE value="Hermes 0.1.1 Privacy Policy" />
     <MESSAGE value="404 page design fix" />
     <MESSAGE value="Hermes Privacy Policy, again" />
-    <option name="LAST_COMMIT_MESSAGE" value="Hermes Privacy Policy, again" />
+    <MESSAGE value="D-U-N-S® Number" />
+    <option name="LAST_COMMIT_MESSAGE" value="D-U-N-S® Number" />
   </component>
 </project>

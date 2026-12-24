@@ -1,0 +1,90 @@
++++
+type = "page"
+draft = false
+title = 'Privacy Policy'
++++
+<h1 id="privacy-policy-logophilia-embers">Privacy Policy — Logophilia Embers</h1>
+<p><strong>Effective date:</strong> 22 December 2026</p>
+<p><strong>App:</strong> Logophilia Embers (<code>eu.logophilia.embers</code>)<br><strong>Developer:</strong> Eduard Pech / Logophilia<br><strong>Contact:</strong> <a href="mailto:eduard.pech@logophilia.eu">eduard.pech@logophilia.eu</a><br><strong>Website:</strong> <a href="https://logophilia.eu/embers/">https://logophilia.eu/embers/</a></p>
+<h2 id="the-short-version">The short version</h2>
+<p>Logophilia Embers is a local KDP sales dashboard. It has no Embers account, no
+cloud service and no telemetry, and the developer does not collect, sell or
+share your personal information. Embers connects directly to Amazon using your
+own KDP session so it can download your reports, Bestseller ranks and cover
+images onto your device. Your sales database, source files and cached covers
+stay in Embers&#39; private app storage.</p>
+<p>Logophilia Embers is an independent app. It is not affiliated with, endorsed by
+or supported by Amazon.</p>
+<h2 id="signing-in-to-amazon">Signing in to Amazon</h2>
+<ul>
+<li>Embers opens Amazon&#39;s own sign-in page in an embedded WebView at
+<code>https://kdpreports.amazon.com/reports/orders</code>. You type your Amazon password
+and any one-time code or challenge directly into Amazon&#39;s page.</li>
+<li>Embers does not read, log, store or transmit your Amazon password, email
+address, username or one-time codes.</li>
+<li>After Amazon redirects back to the KDP Reports page, Embers reads the Amazon
+session cookies that Amazon itself set for the Amazon hosts involved in the
+sign-in chain. Those cookie headers are stored <strong>on your device</strong> in private
+SharedPreferences, encrypted with a key held by the Android Keystore.</li>
+<li>Embers keeps the session only to make requests to Amazon&#39;s own KDP and
+Author Central hosts on your behalf. It does not send the session to the
+developer or to any non-Amazon server, and it strips cookies from report
+download (S3) and cover-image requests.</li>
+<li><strong>Disconnect</strong> in Embers deletes the stored Amazon session and clears the
+WebView cookies. It deliberately leaves your local sales history in place.
+The hidden <strong>Reset app</strong> action clears the session, local sales database,
+source archive, cached covers and settings from the device.</li>
+</ul>
+<h2 id="information-sent-over-the-network">Information sent over the network</h2>
+<p>Embers makes network requests only to Amazon services:</p>
+<ul>
+<li><code>www.amazon.com</code>, <code>kdp.amazon.com</code> and <code>kdpreports.amazon.com</code> during the
+embedded Amazon sign-in flow;</li>
+<li><code>kdpreports.amazon.com</code> for your KDP reports and royalty data;</li>
+<li><code>author.amazon.com</code> for title metadata and historical Bestseller ranks;</li>
+<li><code>m.media-amazon.com</code> for cover images by ASIN, with no cookies;</li>
+<li>the Amazon-returned S3 URL for downloading a report workbook, with no
+cookies.</li>
+</ul>
+<p>Requests to KDP and Author Central carry only the session cookie headers for
+the host being called and standard HTTP headers needed by the service. Reports,
+royalty JSON and cover files are downloaded over HTTPS. The app does not send
+your data to a Logophilia API or to any developer-operated server.</p>
+<p>As with any internet service, Amazon and its hosting providers may process
+technical request information such as your IP address, request time and HTTP
+headers to provide the service and protect their systems. That processing is
+governed by Amazon&#39;s own privacy policy and terms, not by this policy.</p>
+<h2 id="data-stored-on-your-device">Data stored on your device</h2>
+<ul>
+<li>A private Room database containing the KDP sales, orders, KENP pages,
+royalties, title estimates, marketplace totals, Bestseller ranks and
+sync/consolidation state that Embers retrieves for you.</li>
+<li>The source files Embers downloads from Amazon — daily and monthly workbooks
+and royalty JSON — kept verbatim in the app&#39;s private files directory so the
+local database can be rebuilt without downloading history again.</li>
+<li>Cover images cached from Amazon&#39;s image CDN, plus their last-check metadata.</li>
+<li>The encrypted Amazon session cookie headers described above.</li>
+<li>Local preferences: theme choice, startup view, visual card orders, sync
+cooldown/invalidation timestamps and whether <strong>Sync on app start</strong> is on.</li>
+</ul>
+<p>Android cloud backup is disabled for Embers (<code>android:allowBackup=&quot;false&quot;</code>), so
+this app data is not copied to a Google cloud backup. Uninstalling the app
+removes its private storage and preferences from your device.</p>
+<h2 id="analytics-advertising-and-third-parties">Analytics, advertising and third parties</h2>
+<ul>
+<li>There is no advertising, no in-app purchasing and no third-party analytics or
+crash-reporting SDK in Embers.</li>
+<li>Embers does not use an advertising identifier or build a usage profile.</li>
+<li>The developer does not receive your sales data, Amazon credentials or
+reading/sync activity.</li>
+<li>Embers does not sell or share personal information. Amazon&#39;s handling of
+your KDP account is governed by your own agreement with Amazon.</li>
+</ul>
+<h2 id="children">Children</h2>
+<p>Embers is a business reporting tool for KDP publishers and is not directed at
+children. It does not knowingly collect personal information from anyone,
+including children, and has no social or user-generated-content features.</p>
+<h2 id="changes-and-contact">Changes and contact</h2>
+<p>If this policy changes, the updated version will be published at the same
+public URL with a new effective date. Questions about this policy can be sent
+to <a href="mailto:eduard.pech@logophilia.eu">eduard.pech@logophilia.eu</a>.</p>
