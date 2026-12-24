@@ -1,14 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="AgentSessionsTreeProjectOrder">{}</component>
+  <component name="AirCodeReview"><![CDATA[{
+  "review": {
+    "session": {
+      "workspaceId": {
+        "value": "/home/Ed/Nextcloud-Logophilia/Logophilia.eu/repo/website"
+      },
+      "localSessionIdentity": {
+        "projectDirectory": "/home/Ed/Nextcloud-Logophilia/Logophilia.eu/repo/website",
+        "localSessionId": "local:c5482511-c6d7-4ebb-a785-1f4f2b81f321"
+      }
+    },
+    "agentId": "opencode",
+    "fileReads": [
+      {
+        "path": "/home/Ed/Nextcloud-Logophilia/Logophilia.eu/repo/website/.idea/workspace.xml",
+        "algorithm": "SHA-256",
+        "value": "83266a7e3699663288d17b5d5c639440f557c8f04f2998927cfc13efd8c18e3a"
+      },
+      {
+        "path": "/home/Ed/Nextcloud-Logophilia/Logophilia.eu/repo/website/static/files/embers-demo.bin"
+      }
+    ]
+  }
+}]]></component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5472684e-ca05-4289-9d23-bfd482c66916" name="Changes" comment="D-U-N-S® Number">
-      <change afterPath="$PROJECT_DIR$/content/embers/privacy/index.html" afterDir="false" />
+    <list default="true" id="5472684e-ca05-4289-9d23-bfd482c66916" name="Changes" comment="Embers privacy policy">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/embers/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/content/embers.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/embers.html" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -58,23 +81,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0002231499818772" />
-      <entry key="MS500" value="1.2460919679707276" />
-      <entry key="S2" value="3.1734497952863654" />
-      <entry key="S5" value="6.188435838031751" />
-      <entry key="S10" value="10.863127176800404" />
-      <entry key="S30" value="30.67393278407458" />
-      <entry key="S60" value="55.20194154830223" />
-      <entry key="M2" value="82.7937636399477" />
-      <entry key="M5" value="110.74870854478775" />
-      <entry key="M10" value="130.1118900688039" />
-      <entry key="M15" value="147.39606660441754" />
-      <entry key="M30" value="192.7784931423008" />
-      <entry key="H1" value="270.7874424597556" />
-      <entry key="H2" value="564.284908347039" />
-      <entry key="H4" value="1508.0867284797305" />
-      <entry key="D1" value="5388.672792526981" />
-      <entry key="W1" value="7034.195742760243" />
+      <entry key="MS100" value="1.0128981844621199" />
+      <entry key="MS500" value="1.6752867301391434" />
+      <entry key="S2" value="3.7477569769281183" />
+      <entry key="S5" value="4.904129803896129" />
+      <entry key="S10" value="5.412476469709229" />
+      <entry key="S30" value="6.052709604688254" />
+      <entry key="S60" value="10.960100535252113" />
+      <entry key="M2" value="31.024391495334076" />
+      <entry key="M5" value="74.66176063915549" />
+      <entry key="M10" value="108.45353745089143" />
+      <entry key="M15" value="131.6892176852551" />
+      <entry key="M30" value="184.0197563759224" />
+      <entry key="H1" value="266.21641032060165" />
+      <entry key="H2" value="559.1619396429888" />
+      <entry key="H4" value="1499.150082193201" />
+      <entry key="D1" value="5385.740816694666" />
+      <entry key="W1" value="7038.528917706863" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -83,36 +106,36 @@
       <entry key="S5" value="0.0" />
       <entry key="S10" value="0.0" />
       <entry key="S30" value="0.0" />
-      <entry key="S60" value="7.965611882367138E-199" />
-      <entry key="M2" value="1.9440024175056334E-99" />
-      <entry key="M5" value="8.549989035775515E-40" />
-      <entry key="M10" value="6.53095208346643E-20" />
-      <entry key="M15" value="2.7724562268165216E-13" />
-      <entry key="M30" value="1.177233165579812E-6" />
-      <entry key="H1" value="0.002426815327809092" />
-      <entry key="H2" value="0.11265490736255611" />
-      <entry key="H4" value="0.9141282111397087" />
-      <entry key="D1" value="11.205143234564384" />
-      <entry key="W1" value="19.90191440334292" />
+      <entry key="S60" value="7.307425837062217E-200" />
+      <entry key="M2" value="5.888022187888873E-100" />
+      <entry key="M5" value="5.302425956307055E-40" />
+      <entry key="M10" value="5.143171721182134E-20" />
+      <entry key="M15" value="2.364291656431737E-13" />
+      <entry key="M30" value="1.0871279574955293E-6" />
+      <entry key="H1" value="0.00233209274130258" />
+      <entry key="H2" value="0.11043447190619904" />
+      <entry key="H4" value="0.9050746145150425" />
+      <entry key="D1" value="11.186570340366183" />
+      <entry key="W1" value="19.897198469502005" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9728735050282398" />
-      <entry key="MS500" value="1.2394989657031128" />
-      <entry key="S2" value="3.169414820426719" />
-      <entry key="S5" value="6.1852080917466985" />
-      <entry key="S10" value="10.860157771071341" />
-      <entry key="S30" value="30.66940705568783" />
-      <entry key="S60" value="55.19680945031997" />
-      <entry key="M2" value="82.78959979739764" />
-      <entry key="M5" value="110.74633082721336" />
-      <entry key="M10" value="130.11000816254028" />
-      <entry key="M15" value="147.39423342744706" />
-      <entry key="M30" value="192.7768845945406" />
-      <entry key="H1" value="270.78859482761504" />
-      <entry key="H2" value="564.3959800876193" />
-      <entry key="H4" value="1508.998455536102" />
-      <entry key="D1" value="5399.876056265409" />
-      <entry key="W1" value="7054.097270451999" />
+      <entry key="MS100" value="0.9921406435570711" />
+      <entry key="MS500" value="1.656540395517136" />
+      <entry key="S2" value="3.711919798849367" />
+      <entry key="S5" value="4.881626094437687" />
+      <entry key="S10" value="5.39938122015596" />
+      <entry key="S30" value="6.0478402991015505" />
+      <entry key="S60" value="10.957151974176956" />
+      <entry key="M2" value="31.021875624126196" />
+      <entry key="M5" value="74.6597803257593" />
+      <entry key="M10" value="108.45180192751802" />
+      <entry key="M15" value="131.68748524190434" />
+      <entry key="M30" value="184.0181862998833" />
+      <entry key="H1" value="266.21747536860187" />
+      <entry key="H2" value="559.270800977421" />
+      <entry key="H4" value="1500.0527688455438" />
+      <entry key="D1" value="5396.925508889296" />
+      <entry key="W1" value="7058.4257293042765" />
     </decayedShown>
   </component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/usr/bin/php" />
@@ -352,15 +375,9 @@
       <workItem from="1797714344114" duration="10000" />
       <workItem from="1797943196515" duration="631000" />
       <workItem from="1797984520245" duration="1210000" />
-      <workItem from="1798073190550" duration="2219000" />
-    </task>
-    <task id="LOCAL-00111" summary="Kurd Laßwitz biography">
-      <option name="closed" value="true" />
-      <created>1781499903961</created>
-      <option name="number" value="00111" />
-      <option name="presentableId" value="LOCAL-00111" />
-      <option name="project" value="LOCAL" />
-      <updated>1781499903962</updated>
+      <workItem from="1798073190550" duration="2381000" />
+      <workItem from="1798077109275" duration="3000" />
+      <workItem from="1798083851909" duration="442000" />
     </task>
     <task id="LOCAL-00112" summary="Kurd Laßwitz biography">
       <option name="closed" value="true" />
@@ -746,7 +763,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797654395099</updated>
     </task>
-    <option name="localTasksCounter" value="160" />
+    <task id="LOCAL-00160" summary="Embers privacy policy">
+      <option name="closed" value="true" />
+      <created>1798076947214</created>
+      <option name="number" value="00160" />
+      <option name="presentableId" value="LOCAL-00160" />
+      <option name="project" value="LOCAL" />
+      <updated>1798076947214</updated>
+    </task>
+    <option name="localTasksCounter" value="161" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -784,7 +809,6 @@
     <ignored-roots>
       <path value="$PROJECT_DIR$/.." />
     </ignored-roots>
-    <MESSAGE value="tpsf-27: new cover" />
     <MESSAGE value="tpsf-27: small fix to cover" />
     <MESSAGE value="tpsf-27: terms of surrender" />
     <MESSAGE value="2026 cover refresh" />
@@ -809,6 +833,7 @@
     <MESSAGE value="404 page design fix" />
     <MESSAGE value="Hermes Privacy Policy, again" />
     <MESSAGE value="D-U-N-S® Number" />
-    <option name="LAST_COMMIT_MESSAGE" value="D-U-N-S® Number" />
+    <MESSAGE value="Embers privacy policy" />
+    <option name="LAST_COMMIT_MESSAGE" value="Embers privacy policy" />
   </component>
 </project>
